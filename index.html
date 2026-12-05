@@ -34,6 +34,8 @@
   .upi { font-size: 1.2rem; }
   .upi strong { letter-spacing: .02em; }
   .btn { display: inline-block; font: inherit; font-weight: 700; padding: 10px 18px; border-radius: 12px; border: 0; background: var(--accent); color: var(--bg); text-decoration: none; cursor: pointer; margin: 6px 10px 6px 0; }
+  .qr { display: block; width: 240px; height: auto; margin: 4px 0 10px; border-radius: 12px; }
+  @media (pointer: coarse) { .qr { width: 200px; } }
   #copy-status { min-height: 1.6em; font-weight: 600; }
   footer { padding-top: 30px; padding-bottom: 50px; color: var(--soft); font-size: .95rem; }
 </style>
@@ -242,6 +244,7 @@
   <section class="support" aria-labelledby="support">
     <p>All these projects are free and will stay free. If you would like to support the development of my projects, you can give whatever you like, once or whenever you wish. Any amount is welcome.</p>
     <p class="upi">UPI ID: <strong id="upi-id">hamsajaisal@ybl</strong><br>Name: Hamsa Jaisal</p>
+    <img class="qr" src="upi-qr.png" width="240" height="271" alt="QR code to pay Hamsa Jaisal K P by UPI. Scan it with any UPI app.">
     <button class="btn" id="copy-upi" type="button">Copy UPI ID</button>
     <a class="btn" id="pay-upi" href="upi://pay?pa=hamsajaisal@ybl&amp;pn=Hamsa%20Jaisal&amp;cu=INR">Open in a UPI app (phone)</a>
     <p id="copy-status" role="status" aria-live="polite"></p>
