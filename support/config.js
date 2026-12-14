@@ -1,7 +1,8 @@
 // Support page settings. Edit this file to add projects or change the server address.
 window.SUPPORT_CONFIG = {
-  // Railway server address (no slash at the end).
-  apiBase: "https://web-production-43c77cdf.up.railway.app",
+  // Server address (no slash at the end). This is the Cloudflare Worker that forwards to Railway,
+  // because some internet providers in India block *.railway.app addresses.
+  apiBase: "https://support-desk.hamsajaisal.workers.dev",
 
   // Projects in the dropdown.
   // key: used in links (?project=key) and matched against the GitHub Pages path
