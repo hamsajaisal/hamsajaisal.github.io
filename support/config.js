@@ -30,6 +30,7 @@ window.SUPPORT_CONFIG = {
     { key: "youtube-accessible-downloader", ml: "YouTube Accessible Downloader", en: "YouTube Accessible Downloader" },
     { key: "accessible-nekogram", ml: "Accessible Nekogram", en: "Accessible Nekogram" },
     { key: "quran-malayalam-bot", ml: "ഖുർആൻ മലയാളം ബോട്ട്", en: "Quran Malayalam Bot" },
-    { key: "vijnanadeepam-bot", ml: "വിജ്ഞാനദീപം ബോട്ട്", en: "Vijnanadeepam Bot", aliases: ["vijnanadeepambot"] }
+    { key: "vijnanadeepam-bot", ml: "വിജ്ഞാനദീപം ബോട്ട്", en: "Vijnanadeepam Bot", aliases: ["vijnanadeepambot"] },
+    { key: "prepsphere", ml: "പ്രെപ്‌സ്ഫിയർ (പരീക്ഷാ പരിശീലനം)", en: "PrepSphere — Competitive Exam Preparation Hub" }
   ]
 };
