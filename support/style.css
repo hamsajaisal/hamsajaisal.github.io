@@ -1,0 +1,97 @@
+:root {
+  --bg: #fdfcf8;
+  --fg: #1b1b1b;
+  --muted: #4a4a4a;
+  --line: #8a8a8a;
+  --accent: #0b5a8c;
+  --accent-fg: #ffffff;
+  --user-bg: #eaf2f8;
+  --staff-bg: #eef6ea;
+  --error: #a3120b;
+  --error-bg: #fdecea;
+  --focus: #e8a400;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121212;
+    --fg: #f2f2f2;
+    --muted: #c8c8c8;
+    --line: #8f8f8f;
+    --accent: #7cc4f5;
+    --accent-fg: #0b0b0b;
+    --user-bg: #1d2a35;
+    --staff-bg: #1e2c1c;
+    --error: #ff8a80;
+    --error-bg: #3a1513;
+    --focus: #ffd45c;
+  }
+}
+
+* { box-sizing: border-box; }
+html { font-size: 112.5%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Noto Sans Malayalam", "Manjari", "Nirmala UI", system-ui, sans-serif;
+  line-height: 1.6;
+}
+main, .top { max-width: 44rem; margin: 0 auto; padding: 1rem; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.brand { margin: 0; font-weight: 600; color: var(--muted); }
+h1 { font-size: 1.6rem; line-height: 1.3; margin: 0.5rem 0 0.75rem; }
+h2 { font-size: 1.25rem; margin: 1.75rem 0 0.5rem; }
+
+.skip { position: absolute; left: -999px; top: 0; background: var(--accent); color: var(--accent-fg); padding: 0.5rem 1rem; }
+.skip:focus { left: 0.5rem; z-index: 10; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.field { margin: 0 0 1.25rem; }
+fieldset.field { border: 1px solid var(--line); border-radius: 8px; padding: 0.75rem 1rem; }
+legend { font-weight: 700; padding: 0 0.25rem; }
+label { font-weight: 700; display: inline-block; margin-bottom: 0.3rem; }
+.choice { display: flex; align-items: center; gap: 0.6rem; font-weight: 400; padding: 0.35rem 0; margin: 0; cursor: pointer; }
+.choice input { width: 1.3rem; height: 1.3rem; accent-color: var(--accent); }
+input[type=text], input[type=tel], select, textarea {
+  width: 100%;
+  font: inherit;
+  color: inherit;
+  background: var(--bg);
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  padding: 0.6rem 0.7rem;
+}
+textarea { resize: vertical; }
+.req, .opt { font-weight: 400; color: var(--muted); }
+.hint { color: var(--muted); margin: 0.3rem 0 0; font-size: 0.95rem; }
+.field-error { color: var(--error); font-weight: 700; margin: 0.3rem 0 0; }
+[aria-invalid="true"] { border-color: var(--error) !important; }
+
+button { font: inherit; cursor: pointer; border-radius: 8px; }
+.primary { background: var(--accent); color: var(--accent-fg); border: 2px solid var(--accent); padding: 0.7rem 1.6rem; font-weight: 700; min-height: 48px; }
+.secondary { background: transparent; color: var(--accent); border: 2px solid var(--accent); padding: 0.5rem 1rem; min-height: 44px; }
+.link-btn { background: none; border: none; color: var(--accent); text-decoration: underline; padding: 0.4rem; min-height: 44px; }
+button[disabled] { opacity: 0.6; cursor: wait; }
+
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+.error-box { background: var(--error-bg); color: var(--error); border: 2px solid var(--error); border-radius: 8px; padding: 0.75rem 1rem; margin: 0 0 1rem; font-weight: 700; }
+.notice { border: 2px solid var(--accent); border-radius: 8px; padding: 0.75rem 1rem; margin: 1rem 0; }
+.notice p { margin-top: 0; }
+.meta { color: var(--muted); margin-top: 0; }
+
+.thread { list-style: none; padding: 0; margin: 0 0 1rem; }
+.thread li { border-radius: 10px; padding: 0.75rem 1rem; margin: 0 0 0.75rem; border: 1px solid var(--line); }
+.thread li.user { background: var(--user-bg); margin-left: 1.5rem; }
+.thread li.staff { background: var(--staff-bg); margin-right: 1.5rem; }
+.thread .who { font-weight: 700; margin: 0; }
+.thread .when { font-weight: 400; color: var(--muted); font-size: 0.9rem; }
+.thread .body { margin: 0.35rem 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+#my-list { padding-left: 1.2rem; }
+#my-list li { margin: 0.35rem 0; }
+#my-list a { color: var(--accent); }
+
+.trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }

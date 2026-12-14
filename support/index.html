@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>സംശയങ്ങളും പരാതികളും | Help &amp; Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">പ്രധാന ഭാഗത്തേക്ക് പോകുക</a>
+
+  <header class="top">
+    <p class="brand" data-i18n="brand">സ്കൂളുകൾക്കായുള്ള സൗജന്യ ആപ്പുകൾ</p>
+    <button type="button" id="lang-toggle" class="link-btn" lang="en">English</button>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Status messages for screen readers -->
+    <div id="live" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- New question -->
+    <section id="view-form" aria-labelledby="form-title">
+      <h1 id="form-title" data-i18n="formTitle">സംശയം ചോദിക്കൂ, പ്രശ്നം അറിയിക്കൂ</h1>
+      <p data-i18n="formIntro">ആപ്പുകളെക്കുറിച്ചുള്ള സംശയങ്ങൾ, കണ്ടെത്തിയ പ്രശ്നങ്ങൾ, പുതിയ ആശയങ്ങൾ എന്നിവ ഇവിടെ എഴുതാം. മറുപടി ഈ പേജിൽ തന്നെ ലഭിക്കും.</p>
+
+      <div id="form-error" class="error-box" role="alert" tabindex="-1" hidden></div>
+
+      <form id="ticket-form" novalidate>
+        <div class="field">
+          <label for="project" data-i18n="project">ഏത് ആപ്പിനെക്കുറിച്ചാണ്?</label>
+          <select id="project" name="project"></select>
+        </div>
+
+        <fieldset class="field">
+          <legend data-i18n="kind">എന്താണ് അറിയിക്കേണ്ടത്?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="kind" value="doubt" checked> <span data-i18n="kindDoubt">സംശയം / ചോദ്യം</span></label>
+            <label class="choice"><input type="radio" name="kind" value="bug"> <span data-i18n="kindBug">എന്തോ ശരിയായി പ്രവർത്തിക്കുന്നില്ല</span></label>
+            <label class="choice"><input type="radio" name="kind" value="idea"> <span data-i18n="kindIdea">പുതിയ ആശയം / നിർദ്ദേശം</span></label>
+            <label class="choice"><input type="radio" name="kind" value="other"> <span data-i18n="kindOther">മറ്റുള്ളവ</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="name"><span data-i18n="name">നിങ്ങളുടെ പേര്</span> <span class="req" data-i18n="required">(നിർബന്ധം)</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="name-err">
+          <p id="name-err" class="field-error" hidden></p>
+        </div>
+
+        <div class="field">
+          <label for="phone"><span data-i18n="phone">ഫോൺ നമ്പർ</span> <span class="opt" data-i18n="optional">(നിർബന്ധമില്ല)</span></label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" aria-describedby="phone-hint">
+          <p id="phone-hint" class="hint" data-i18n="phoneHint">നേരിട്ട് വിളിച്ച് സഹായിക്കേണ്ടി വന്നാൽ മാത്രം ഉപയോഗിക്കും.</p>
+        </div>
+
+        <div class="field">
+          <label for="message"><span data-i18n="message">നിങ്ങളുടെ സംശയം / പ്രശ്നം</span> <span class="req" data-i18n="required">(നിർബന്ധം)</span></label>
+          <textarea id="message" name="message" rows="7" maxlength="3000" required aria-describedby="message-hint message-err"></textarea>
+          <p id="message-hint" class="hint" data-i18n="messageHint">പ്രശ്നമാണെങ്കിൽ, എന്ത് ചെയ്തപ്പോഴാണ് സംഭവിച്ചതെന്നും ഏത് ഫോൺ / കമ്പ്യൂട്ടർ ആണെന്നും എഴുതിയാൽ വേഗം പരിഹരിക്കാം.</p>
+          <p id="message-err" class="field-error" hidden></p>
+        </div>
+
+        <!-- Spam trap: people never see or fill this -->
+        <div class="trap" aria-hidden="true">
+          <label for="website">Website</label>
+          <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <button type="submit" id="submit-btn" class="primary" data-i18n="send">അയക്കുക</button>
+      </form>
+
+      <section id="my-tickets" aria-labelledby="my-title" hidden>
+        <h2 id="my-title" data-i18n="myTickets">നിങ്ങൾ മുമ്പ് ചോദിച്ചവ</h2>
+        <ul id="my-list"></ul>
+      </section>
+    </section>
+
+    <!-- One ticket conversation -->
+    <section id="view-ticket" aria-labelledby="ticket-title" hidden>
+      <h1 id="ticket-title" tabindex="-1"></h1>
+      <p id="ticket-meta" class="meta"></p>
+
+      <div id="ticket-notice" class="notice" hidden>
+        <p data-i18n="savedNotice">ലഭിച്ചു! മറുപടി ഈ പേജിൽ വരും. ഈ ബ്രൗസറിൽ ഈ പേജ് ഓർത്തുവെക്കും. മറ്റൊരു ഫോണിൽ നിന്ന് നോക്കാൻ താഴെയുള്ള ലിങ്ക് സൂക്ഷിക്കുക.</p>
+        <button type="button" id="copy-link" class="secondary" data-i18n="copyLink">ലിങ്ക് കോപ്പി ചെയ്യുക</button>
+      </div>
+
+      <div id="ticket-error" class="error-box" role="alert" hidden></div>
+
+      <h2 data-i18n="conversation">സംഭാഷണം</h2>
+      <ol id="thread" class="thread"></ol>
+      <p id="waiting" class="hint" data-i18n="waiting">മറുപടി വന്നിട്ടില്ല. വന്നാൽ ഇവിടെ കാണിക്കും, പേജ് തുറന്നിരിക്കുമ്പോൾ തനിയെ പുതുക്കും.</p>
+      <button type="button" id="refresh-btn" class="secondary" data-i18n="refresh">ഇപ്പോൾ പുതുക്കുക</button>
+
+      <form id="reply-form" novalidate>
+        <div class="field">
+          <label for="reply" data-i18n="replyLabel">കൂടുതൽ എഴുതാൻ / മറുപടി നൽകാൻ</label>
+          <textarea id="reply" rows="4" maxlength="3000" required></textarea>
+        </div>
+        <button type="submit" id="reply-btn" class="primary" data-i18n="send">അയക്കുക</button>
+      </form>
+
+      <p><button type="button" id="new-btn" class="link-btn" data-i18n="newQuestion">പുതിയ ചോദ്യം ചോദിക്കുക</button></p>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
