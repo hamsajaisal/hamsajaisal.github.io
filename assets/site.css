@@ -179,3 +179,5 @@ h1, h2, h3, .lead { overflow-wrap: break-word; }
 .feature, .support { min-width: 0; }
 .feature > *, .support > * { min-width: 0; }
 @media (max-width: 640px) { html[data-lang="ml"] h1 { font-size: 1.75rem; } }
+
+.zoom-tip { color: var(--soft); font-size: .98rem; margin: 18px 0 10px; }

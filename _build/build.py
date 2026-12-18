@@ -50,7 +50,7 @@ NAV = [
 HEAD_SCRIPT = """<script>(function(){var l=null;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');}catch(e){}if(!l)l=(navigator.language||'').indexOf('ml')===0?'ml':'en';if(l!=='ml')l='en';var d=document.documentElement;d.setAttribute('data-lang',l);d.lang=l;var t=d.getAttribute('data-title-'+l);if(t)document.title=t;})();</script>"""
 
 
-def page(current, title_en, title_ml, desc, body, skip_en="Skip to main content", skip_ml="പ്രധാന ഭാഗത്തേക്ക് പോകാം"):
+def page(current, title_en, title_ml, desc, body, skip_en="Skip to main content", skip_ml="പ്രധാന ഭാഗത്തേക്ക് പോകാം", extra_head=""):
     nav = "".join(
         f'<li><a href="{href}"{" aria-current=\"page\"" if key == current else ""}>{t(en, ml)}</a></li>'
         for key, href, en, ml in NAV
@@ -70,7 +70,7 @@ def page(current, title_en, title_ml, desc, body, skip_en="Skip to main content"
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
-</head>
+{extra_head}</head>
 <body>
 <a class="skip" href="#main">{t(skip_en, skip_ml)}</a>
 <header class="site-header">
@@ -87,6 +87,8 @@ def page(current, title_en, title_ml, desc, body, skip_en="Skip to main content"
 <footer class="site-footer">
   <div class="wrap">
     <nav data-aria-en="Footer" data-aria-ml="അടിക്കുറിപ്പ് മെനു" aria-label="Footer"><ul>{foot_nav}</ul></nav>
+    {t("Tip: to make the text bigger, press Ctrl and + together. Ctrl and − makes it smaller, and Ctrl and 0 sets it back. On a Mac use Cmd instead of Ctrl. On a phone, spread two fingers on the screen.",
+       "സൂചന: അക്ഷരം വലുതാക്കാൻ Ctrl-ഉം +-ഉം ഒരുമിച്ച് അമർത്തുക. ചെറുതാക്കാൻ Ctrl-ഉം −-ഉം, പഴയ വലിപ്പത്തിലേക്ക് മടങ്ങാൻ Ctrl-ഉം 0-ഉം. Mac-ൽ Ctrl-നു പകരം Cmd. ഫോണിൽ രണ്ട് വിരൽ കൊണ്ട് സ്ക്രീനിൽ അകത്തി വലുതാക്കാം.", "p", "zoom-tip")}
     {t(f"© {YEAR} Hamsa Jaisal KP. Each project has its own open source licence, shown in its source code. This site collects no data and uses no cookies.",
        f"© {YEAR} Hamsa Jaisal KP. ഓരോ പ്രോജക്ടിനും അതിന്റേതായ ഓപ്പൺ സോഴ്സ് ലൈസൻസ് ഉണ്ട്, അത് source code-ൽ കാണാം. ഈ സൈറ്റ് ഒരു വിവരവും ശേഖരിക്കുന്നില്ല, cookies ഉപയോഗിക്കുന്നില്ല.", "p")}
   </div>
@@ -485,8 +487,28 @@ def build_guides():
             f"How to use {n}: {x['desc']['en']}", body))
 
 
+def build_blog_layout():
+    """Writes the shared page frame into the separate "blogs" repo (if it sits next to this repo),
+    so the blog has the same header, menu and footer as the main site. Jekyll fills in the rest."""
+    blog_root = os.path.join(os.path.dirname(ROOT), "blogs")
+    if not os.path.isdir(blog_root):
+        return
+    title_en = "{% if page.title %}{{ page.title | escape }} – Hamsa Jaisal{% else %}Blog – Hamsa Jaisal{% endif %}"
+    title_ml = "{% if page.title %}{{ page.title | escape }} – ഹംസ ജൈസൽ{% else %}ബ്ലോഗ് – ഹംസ ജൈസൽ{% endif %}"
+    desc = "{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 | escape }}{% else %}Blog posts by Hamsa Jaisal KP{% endif %}"
+    extra = '<link rel="stylesheet" href="{{ \'/assets/blog.css\' | relative_url }}">\n{% feed_meta %}\n'
+    out = page("blog", title_en, title_ml, desc, "{{ content }}", extra_head=extra)
+    out = out.replace(' aria-current="page"', '{% if page.url == \'/\' %} aria-current="page"{% endif %}')
+    path = os.path.join(blog_root, "_layouts", "default.html")
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(out.replace("<!DOCTYPE html>\n", "<!DOCTYPE html>\n<!-- This file is made by _build/build.py in the hamsajaisal.github.io repo. Change it there. -->\n", 1))
+    print("wrote", path)
+
+
 if __name__ == "__main__":
     build_home()
     build_about()
     build_tools()
     build_guides()
+    build_blog_layout()
