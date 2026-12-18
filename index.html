@@ -1,370 +1,162 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title-en="Hamsa Jaisal – free and accessible tools for Kerala classrooms" data-title-ml="ഹംസ ജൈസൽ – കേരളത്തിലെ ക്ലാസ് മുറികൾക്കായി സൗജന്യ ടൂളുകൾ">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hamsa Jaisal KP – free and open source tools for schools</title>
+<title>Hamsa Jaisal – free and accessible tools for Kerala classrooms</title>
+<script>(function(){var l=null;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');}catch(e){}if(!l)l=(navigator.language||'').indexOf('ml')===0?'ml':'en';if(l!=='ml')l='en';var d=document.documentElement;d.setAttribute('data-lang',l);d.lang=l;var t=d.getAttribute('data-title-'+l);if(t)document.title=t;})();</script>
 <meta name="description" content="Free and open source tools by Hamsa Jaisal KP for Kerala schools, for blind and low-vision teachers and students, and for children preparing for exams.">
-<style>
-  :root { --bg: #fbf8f2; --card: #fff; --ink: #1f2623; --soft: #4d5a55; --accent: #0f5c4d; --line: #d9e2de; --tag: #e6f1ed; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #141917; --card: #1d2421; --ink: #eef3f1; --soft: #b5c2bd; --accent: #7fd6c0; --line: #33403b; --tag: #24332e; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, "Segoe UI", Roboto, "Noto Sans Malayalam", "Nirmala UI", sans-serif; }
-  html[lang="ml"] body { line-height: 1.75; }
-  a { color: var(--accent); }
-  a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-  .skip { position: absolute; left: -9999px; }
-  .skip:focus { left: 12px; top: 12px; background: var(--card); padding: 8px 12px; z-index: 9; }
-  header, main, footer { max-width: 820px; margin: 0 auto; padding: 0 20px; }
-  header { padding-top: 24px; }
-  .lang-row { display: flex; justify-content: flex-end; margin: 0 0 12px; }
-  .lang-btn { font: inherit; font-weight: 700; padding: 6px 16px; border-radius: 999px; border: 2px solid var(--accent); background: transparent; color: var(--accent); cursor: pointer; }
-  h1 { font-size: 2rem; line-height: 1.3; margin: 0 0 12px; }
-  h2 { font-size: 1.45rem; margin: 44px 0 6px; color: var(--accent); }
-  h3 { font-size: 1.15rem; margin: 0 0 2px; }
-  .lead { font-size: 1.1rem; color: var(--soft); margin: 0 0 18px; }
-  .group-note { color: var(--soft); margin: 0 0 14px; }
-  .nav { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; }
-  .nav a { display: inline-block; padding: 8px 16px; border: 2px solid var(--accent); border-radius: 999px; text-decoration: none; font-weight: 600; }
-  .project { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin: 0 0 14px; }
-  .kind { display: inline-block; font-size: .85rem; background: var(--tag); padding: 1px 10px; border-radius: 999px; margin: 0 0 6px; }
-  .project p { margin: 6px 0; }
-  .links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 8px 0 0; padding: 0; list-style: none; }
-  .links a { font-weight: 600; }
-  .support { background: var(--card); border: 2px solid var(--accent); border-radius: 16px; padding: 18px 20px; }
-  .upi { font-size: 1.2rem; }
-  .upi strong { letter-spacing: .02em; }
-  .btn { display: inline-block; font: inherit; font-weight: 700; padding: 10px 18px; border-radius: 12px; border: 0; background: var(--accent); color: var(--bg); text-decoration: none; cursor: pointer; margin: 6px 10px 6px 0; }
-  .qr { display: block; width: 240px; height: auto; margin: 4px 0 10px; border-radius: 12px; }
-  @media (pointer: coarse) { .qr { width: 200px; } }
-  #copy-status { min-height: 1.6em; font-weight: 600; }
-  footer { padding-top: 30px; padding-bottom: 50px; color: var(--soft); font-size: .95rem; }
-</style>
+<meta property="og:title" content="Hamsa Jaisal – free and accessible tools for Kerala classrooms">
+<meta property="og:description" content="Free and open source tools by Hamsa Jaisal KP for Kerala schools, for blind and low-vision teachers and students, and for children preparing for exams.">
+<meta name="theme-color" content="#0d5a4a">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main" data-t="skip">Skip to the projects</a>
-
-<header>
-  <div class="lang-row"><button type="button" class="lang-btn" id="lang-btn" lang="ml">മലയാളം</button></div>
-  <h1 data-t="title">Free tools for Kerala classrooms</h1>
-  <p class="lead" data-t="lead">Hello, I'm Hamsa Jaisal KP from Parappanangadi, Kerala, a B.Ed student at the Government College of Teacher Education, Kozhikode. I have a visual impairment, so accessibility matters in everything I build. I make free software for schools, for blind and low-vision teachers and students, and for children preparing for exams.</p>
-  <p data-t="free"><strong>Every project here is free and open source:</strong> no ads, no login, and anyone can read the code on GitHub.</p>
-  <ul class="nav" data-t-label="navLabel" aria-label="On this page">
-    <li><a href="#flagship" data-t="navProjects">Projects</a></li>
-    <li><a href="#support" data-t="navSupport">Support my work</a></li>
-    <li><a href="#contact" data-t="navContact">Contact</a></li>
-  </ul>
+<a class="skip" href="#main"><span class="t-en">Skip to main content</span><span class="t-ml" lang="ml">പ്രധാന ഭാഗത്തേക്ക് പോകാം</span></a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+<rect width="40" height="40" rx="11" fill="#0d5a4a"/><circle cx="31" cy="9" r="4" fill="#e3a93c"/>
+<text x="20" y="27" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#fff">HJ</text></svg><span><span class="t-en">Hamsa Jaisal</span><span class="t-ml" lang="ml">ഹംസ ജൈസൽ</span></span></a>
+    <nav class="site-nav" data-aria-en="Main" data-aria-ml="പ്രധാന മെനു" aria-label="Main"><ul><li><a href="/" aria-current="page"><span class="t-en">Home</span><span class="t-ml" lang="ml">ഹോം</span></a></li><li><a href="/about/"><span class="t-en">About Me</span><span class="t-ml" lang="ml">എന്നെക്കുറിച്ച്</span></a></li><li><a href="/tools/"><span class="t-en">Tools &amp; Applications</span><span class="t-ml" lang="ml">ടൂളുകളും ആപ്പുകളും</span></a></li><li><a href="/blogs/"><span class="t-en">Blogs</span><span class="t-ml" lang="ml">ബ്ലോഗുകൾ</span></a></li><li><a href="/support/"><span class="t-en">Contact</span><span class="t-ml" lang="ml">ബന്ധപ്പെടാൻ</span></a></li></ul></nav>
+    <button type="button" class="lang-btn" id="lang-btn"><span class="t-en" lang="ml">മലയാളം</span><span class="t-ml" lang="en">English</span></button>
+  </div>
 </header>
+<p id="lang-status" class="vh" role="status" aria-live="polite"></p>
+<main id="main" tabindex="-1">
 
-<main id="main">
-
-  <h2 id="flagship" data-t="gFlagship">Flagship project</h2>
-  <article class="project">
-    <h3>Magic Home Tour: USS Practice Game</h3>
-    <span class="kind" data-t="kWebAll">Web, phone or computer</span>
-    <p data-t="pMagic">A 3D Kerala house where every room is a USS subject and the doors open when you answer questions. Daily surprises, a revision cupboard for wrong answers, a forest, a maths park, a boat race and a trip to the Moon. Malayalam and English medium, no login, no ads, nothing tracked. It also has an accessibility mode for children who cannot see the screen.</p>
-    <ul class="links">
-      <li><a href="https://hamsajaisal.github.io/magic-home-tour/" data-t="lPlay">Play it</a></li>
-      <li><a href="https://github.com/hamsajaisal/magic-home-tour" data-t="lSource">Source code</a></li>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="t-en eyebrow">Hamsa Jaisal KP · Parappanangadi, Kerala</p><p class="t-ml eyebrow" lang="ml">ഹംസ ജൈസൽ കെ.പി. · പരപ്പനങ്ങാടി, കേരളം</p>
+      <h1 id="hero-title"><span class="t-en">Free, accessible tools for Kerala classrooms</span><span class="t-ml" lang="ml">കേരളത്തിലെ ക്ലാസ് മുറികൾക്കായി സൗജന്യ ടൂളുകൾ</span></h1>
+      <p class="t-en lead">I make free software for schools, for blind and low-vision teachers and students, and for children preparing for exams. I have a visual impairment myself, so everything I build works with a screen reader and a keyboard.</p><p class="t-ml lead" lang="ml">സ്കൂളുകൾക്കും, കാഴ്ചപരിമിതിയുള്ള അധ്യാപകർക്കും കുട്ടികൾക്കും, പരീക്ഷയ്ക്ക് ഒരുങ്ങുന്ന കുട്ടികൾക്കും വേണ്ടി ഞാൻ സൗജന്യ സോഫ്റ്റ്‌വെയറുകൾ ഉണ്ടാക്കുന്നു. എനിക്കും കാഴ്ചപരിമിതിയുണ്ട്, അതുകൊണ്ട് ഞാൻ ഉണ്ടാക്കുന്നതെല്ലാം screen reader-ഉം keyboard-ഉം കൊണ്ട് ഉപയോഗിക്കാം.</p>
+      <ul class="btn-row">
+        <li><a class="btn" href="/tools/"><span class="t-en">Explore the tools</span><span class="t-ml" lang="ml">ടൂളുകൾ കാണാം</span></a></li>
+        <li><a class="btn btn-ghost" href="/about/"><span class="t-en">About me</span><span class="t-ml" lang="ml">എന്നെക്കുറിച്ച്</span></a></li>
+      </ul>
+    </div>
+    <svg class="hero-art" viewBox="0 0 380 340" aria-hidden="true" focusable="false">
+  <circle cx="300" cy="70" r="46" fill="#e3a93c" opacity=".9"/>
+  <rect x="30" y="70" width="300" height="200" rx="22" fill="#0d5a4a"/>
+  <rect x="48" y="88" width="264" height="164" rx="12" fill="#134f42"/>
+  <g stroke="#f7f3ea" stroke-width="7" stroke-linecap="round" opacity=".92">
+    <line x1="74" y1="122" x2="214" y2="122"/><line x1="74" y1="152" x2="268" y2="152"/><line x1="74" y1="182" x2="182" y2="182"/>
+  </g>
+  <g stroke="#e3a93c" stroke-width="6" stroke-linecap="round">
+    <line x1="210" y1="226" x2="210" y2="206"/><line x1="226" y1="236" x2="226" y2="196"/><line x1="242" y1="230" x2="242" y2="202"/>
+    <line x1="258" y1="240" x2="258" y2="192"/><line x1="274" y1="228" x2="274" y2="204"/>
+  </g>
+  <rect x="120" y="270" width="120" height="14" rx="7" fill="#a8431f"/>
+  <path d="M40 300c40-30 90-34 130-6" fill="none" stroke="#0d5a4a" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+  <path d="M330 250c18 8 26 28 18 48-20-6-32-26-18-48z" fill="#3f8f63"/>
+  <path d="M330 250c-4 22 2 40 18 48" fill="none" stroke="#2a6b48" stroke-width="3"/>
+</svg>
+  </div>
+  <div class="wrap">
+    <ul class="facts">
+      <li><strong>18</strong><span class="t-en">free tools and apps</span><span class="t-ml" lang="ml">സൗജന്യ ടൂളുകളും ആപ്പുകളും</span></li>
+      <li><strong>0</strong><span class="t-en">ads, logins or tracking</span><span class="t-ml" lang="ml">പരസ്യം, ലോഗിൻ, ട്രാക്കിംഗ്</span></li>
+      <li><strong>NVDA · TalkBack</strong><span class="t-en">made for screen readers</span><span class="t-ml" lang="ml">screen reader-കൾക്കായി തയ്യാറാക്കിയത്</span></li>
+      <li><strong lang="ml">മലയാളം · English</strong><span class="t-en">in both languages</span><span class="t-ml" lang="ml">രണ്ട് ഭാഷകളിലും</span></li>
     </ul>
-  </article>
+  </div>
+</section>
 
-  <h2 id="access" data-t="gAccess">For teachers and students who can't rely on sight</h2>
-  <p class="group-note" data-t="nAccess">Each of these is built to be used with a screen reader and a keyboard.</p>
-
-  <article class="project">
-    <h3>Samayam (സമയം)</h3>
-    <span class="kind" data-t="kWindows">Windows app</span>
-    <p data-t="pSamayam">Makes the school timetable and works out who covers a class when a teacher is on leave. Import teachers from Excel, avoid clashes, and share the substitution list on WhatsApp or as a PDF. Guides in Malayalam and English; works fully with NVDA, JAWS and Narrator.</p>
-    <ul class="links">
-      <li><a href="https://github.com/hamsajaisal/samayam/releases/latest" data-t="lDownload">Download</a></li>
-      <li><a href="https://github.com/hamsajaisal/samayam" data-t="lSource">Source code</a></li>
+<section class="section section-alt" aria-labelledby="explore-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="explore-title"><span class="t-en">Explore the site</span><span class="t-ml" lang="ml">സൈറ്റിൽ എന്തൊക്കെ</span></h2>
+      <p class="t-en">Three places to start.</p><p class="t-ml" lang="ml">തുടങ്ങാൻ മൂന്ന് വഴികൾ.</p>
+    </div>
+    <ul class="cards">
+      <li class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div>
+        <h3><a href="/about/"><span class="t-en">About Me</span><span class="t-ml" lang="ml">എന്നെക്കുറിച്ച്</span></a></h3>
+        <p class="t-en">Who I am, why I build these tools, and how accessibility shapes everything I make.</p><p class="t-ml" lang="ml">ഞാൻ ആരാണ്, ഈ ടൂളുകൾ എന്തിന് ഉണ്ടാക്കുന്നു, accessibility എന്റെ എല്ലാ പണിയെയും എങ്ങനെ രൂപപ്പെടുത്തുന്നു എന്ന്.</p>
+        <span class="more" aria-hidden="true"><span class="t-en">Read about me</span><span class="t-ml" lang="ml">എന്നെക്കുറിച്ച് വായിക്കാം</span> →</span>
+      </li>
+      <li class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></div>
+        <h3><a href="/tools/"><span class="t-en">Tools &amp; Applications</span><span class="t-ml" lang="ml">ടൂളുകളും ആപ്പുകളും</span></a></h3>
+        <p class="t-en">All 18 free tools and apps, each with a short guide on how to use it.</p><p class="t-ml" lang="ml">സൗജന്യമായ 18 ടൂളുകളും ആപ്പുകളും, ഓരോന്നും എങ്ങനെ ഉപയോഗിക്കാം എന്ന ചെറിയ വിവരണത്തോടൊപ്പം.</p>
+        <span class="more" aria-hidden="true"><span class="t-en">See all tools</span><span class="t-ml" lang="ml">എല്ലാ ടൂളുകളും കാണാം</span> →</span>
+      </li>
+      <li class="card">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg></div>
+        <h3><a href="/blogs/"><span class="t-en">Blogs</span><span class="t-ml" lang="ml">ബ്ലോഗുകൾ</span></a></h3>
+        <p class="t-en">Notes and stories about teaching, accessibility and building these tools.</p><p class="t-ml" lang="ml">അധ്യാപനം, accessibility, ഈ ടൂളുകൾ ഉണ്ടാക്കുന്നത് എന്നിവയെക്കുറിച്ചുള്ള കുറിപ്പുകളും അനുഭവങ്ങളും.</p>
+        <span class="more" aria-hidden="true"><span class="t-en">Read the blog</span><span class="t-ml" lang="ml">ബ്ലോഗ് വായിക്കാം</span> →</span>
+      </li>
     </ul>
-  </article>
+  </div>
+</section>
 
-  <article class="project">
-    <h3>Accessible Blackboard</h3>
-    <span class="kind" data-t="kWindows">Windows app</span>
-    <p data-t="pBoard">A classroom board for teachers who are blind or have low vision. The teacher types and uses the keyboard with NVDA, and students see big clear text, tables and shapes on the laptop or projector. Notes can be written out like chalk, one point at a time.</p>
-    <ul class="links">
-      <li><a href="https://github.com/hamsajaisal/accessible-blackboard/releases/latest" data-t="lDownload">Download</a></li>
-      <li><a href="https://github.com/hamsajaisal/accessible-blackboard" data-t="lSource">Source code</a></li>
+<section class="section" aria-labelledby="feature-title">
+  <div class="wrap">
+    <div class="feature">
+      <div>
+        <p class="t-en eyebrow">Flagship project</p><p class="t-ml eyebrow" lang="ml">പ്രധാന പ്രോജക്ട്</p>
+        <h2 id="feature-title"><span class="t-en">Magic Home Tour: USS practice game</span><span class="t-ml" lang="ml">മാജിക് ഹോം ടൂർ: USS പരിശീലന കളി</span></h2>
+        <p class="t-en">A 3D Kerala house where every room is a USS subject and the doors open when you answer questions. Daily surprises, a revision cupboard for wrong answers, a terrace with kite flying and star counting, and a secret attic. Malayalam and English medium, no login, no ads, nothing tracked. It also has an accessibility mode for children who cannot see the screen.</p><p class="t-ml" lang="ml">ഓരോ മുറിയും ഓരോ USS വിഷയമായ ഒരു 3D കേരള വീട്. ചോദ്യങ്ങൾക്ക് ഉത്തരം നൽകുമ്പോൾ വാതിലുകൾ തുറക്കും. ദിവസേനയുള്ള സർപ്രൈസുകൾ, തെറ്റിയ ചോദ്യങ്ങൾക്ക് റിവിഷൻ അലമാര, പട്ടം പറത്തലും നക്ഷത്രം എണ്ണലുമുള്ള ടെറസ്, ഒരു രഹസ്യ മച്ചും. മലയാളം, ഇംഗ്ലീഷ് മീഡിയം. ലോഗിൻ ഇല്ല, പരസ്യമില്ല, ഒന്നും ട്രാക്ക് ചെയ്യുന്നില്ല. സ്ക്രീൻ കാണാൻ കഴിയാത്ത കുട്ടികൾക്കായി ഒരു accessibility mode-ഉം ഉണ്ട്.</p>
+        <ul class="btn-row">
+          <li><a class="btn" href="/magic-home-tour/"><span class="t-en">Try Magic Home Tour</span><span class="t-ml" lang="ml">മാജിക് ഹോം ടൂർ തുറക്കാം</span></a></li>
+          <li><a class="btn btn-ghost" href="/tools/magic-home-tour/"><span class="t-en">How to use Magic Home Tour</span><span class="t-ml" lang="ml">മാജിക് ഹോം ടൂർ എങ്ങനെ ഉപയോഗിക്കാം</span></a></li>
+        </ul>
+      </div>
+      <svg class="feature-art" viewBox="0 0 300 240" aria-hidden="true" focusable="false">
+  <circle cx="240" cy="50" r="28" fill="#e3a93c"/>
+  <path d="M30 120 150 40l120 80" fill="#a8431f"/>
+  <rect x="56" y="112" width="188" height="110" rx="6" fill="#fffdf8"/>
+  <rect x="128" y="150" width="44" height="72" rx="22" fill="#0d5a4a" stroke="#e3a93c" stroke-width="4"/>
+  <rect x="78" y="138" width="34" height="30" rx="4" fill="#dcece6"/><rect x="188" y="138" width="34" height="30" rx="4" fill="#dcece6"/>
+  <circle cx="162" cy="188" r="3.5" fill="#e3a93c"/>
+  <path d="M8 224h284" stroke="#dcece6" stroke-width="4" stroke-linecap="round"/>
+</svg>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" aria-labelledby="support-title">
+  <div class="wrap">
+    <h2 id="support-title"><span class="t-en">Support my work</span><span class="t-ml" lang="ml">എന്റെ പ്രവർത്തനങ്ങളെ പിന്തുണയ്ക്കാം</span></h2>
+    <div class="support">
+      <div>
+        <p class="t-en">All these projects are free and will stay free. If you would like to support the development of my projects, you can give whatever you like, once or whenever you wish. Any amount is welcome.</p><p class="t-ml" lang="ml">ഈ പ്രോജക്ടുകളെല്ലാം സൗജന്യമാണ്, എപ്പോഴും സൗജന്യമായിരിക്കും. എന്റെ പ്രോജക്ടുകളുടെ വികസനത്തെ പിന്തുണയ്ക്കാൻ ആഗ്രഹിക്കുന്നുവെങ്കിൽ, നിങ്ങൾക്ക് ഇഷ്ടമുള്ള തുക, ഒരിക്കലോ ഇഷ്ടമുള്ളപ്പോഴോ നൽകാം. എത്ര ചെറിയ തുകയും സ്വാഗതം.</p>
+        <p class="upi"><span class="t-en">UPI ID:</span><span class="t-ml" lang="ml">UPI ID:</span> <strong id="upi-id" lang="en">hamsajaisal@ybl</strong><br><span class="t-en">Name: Hamsa Jaisal</span><span class="t-ml" lang="ml">പേര്: Hamsa Jaisal</span></p>
+        <button class="btn" id="copy-upi" type="button"><span class="t-en">Copy UPI ID</span><span class="t-ml" lang="ml">UPI ID കോപ്പി ചെയ്യാം</span></button>
+        <a class="btn btn-ghost" id="pay-upi" href="upi://pay?pa=hamsajaisal@ybl&amp;pn=Hamsa%20Jaisal&amp;cu=INR"><span class="t-en">Open in a UPI app (phone)</span><span class="t-ml" lang="ml">UPI ആപ്പിൽ തുറക്കാം (ഫോൺ)</span></a>
+        <p id="copy-status" role="status" aria-live="polite"></p>
+        <p class="t-en">You can also help without money: try a tool in your school and tell me what to improve.</p><p class="t-ml" lang="ml">പണമില്ലാതെയും സഹായിക്കാം: ഒരു ടൂൾ നിങ്ങളുടെ സ്കൂളിൽ ഉപയോഗിച്ചുനോക്കി എന്ത് മെച്ചപ്പെടുത്തണമെന്ന് എന്നോട് പറയൂ.</p>
+      </div>
+      <img class="qr" src="/upi-qr.png" width="240" height="271"
+        alt="QR code to pay Hamsa Jaisal K P by UPI. Scan it with any UPI app."
+        data-alt-en="QR code to pay Hamsa Jaisal K P by UPI. Scan it with any UPI app."
+        data-alt-ml="Hamsa Jaisal K P-ക്ക് UPI വഴി പണം അയക്കാനുള്ള QR code. ഏത് UPI ആപ്പ് കൊണ്ടും scan ചെയ്യാം.">
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="contact-title">
+  <div class="wrap">
+    <h2 id="contact-title"><span class="t-en">Contact</span><span class="t-ml" lang="ml">ബന്ധപ്പെടാൻ</span></h2>
+    <p class="t-en">Questions, ideas, a problem in an app, or a tool your school needs? Write to me on the contact page and I will reply there. You can also message me on Telegram.</p><p class="t-ml" lang="ml">ചോദ്യങ്ങളോ ആശയങ്ങളോ, ഒരു ആപ്പിലെ പ്രശ്നമോ, നിങ്ങളുടെ സ്കൂളിന് വേണ്ട ഒരു ടൂളോ ഉണ്ടോ? ബന്ധപ്പെടാനുള്ള പേജിൽ എഴുതൂ, അവിടെ തന്നെ മറുപടി തരാം. Telegram-ലും മെസ്സേജ് അയക്കാം.</p>
+    <p><a class="btn" href="/support/"><span class="t-en">Contact me</span><span class="t-ml" lang="ml">എന്നെ ബന്ധപ്പെടാം</span></a></p>
+    <ul class="link-list">
+      <li><a href="https://t.me/Hamsajaisal"><span class="t-en">Message me on Telegram</span><span class="t-ml" lang="ml">Telegram-ൽ മെസ്സേജ് അയക്കാം</span></a></li>
+      <li><a href="https://github.com/hamsajaisal"><span class="t-en">My GitHub profile</span><span class="t-ml" lang="ml">എന്റെ GitHub profile</span></a></li>
     </ul>
-  </article>
-
-  <article class="project">
-    <h3>VI Teacher Toolkit</h3>
-    <span class="kind" data-t="kAndroid">Android app</span>
-    <p data-t="pToolkit">Class register, attendance, timetable, notes and reminders in one app, made for teachers using TalkBack. Reminders are spoken aloud when a period is about to start. Works offline.</p>
-    <ul class="links">
-      <li><a href="https://play.google.com/store/apps/details?id=com.viteacher.toolkit" data-t="lPlayStore">Get it on Google Play</a></li>
-      <li><a href="https://github.com/hamsajaisal/VITeacherToolkit/releases/latest" data-t="lApk">Download the APK</a></li>
-      <li><a href="https://github.com/hamsajaisal/VITeacherToolkit" data-t="lSource">Source code</a></li>
-    </ul>
-  </article>
-
-  <article class="project">
-    <h3>Accessible Audiobook &amp; Music Player</h3>
-    <span class="kind" data-t="kWinLinux">Windows and Linux</span>
-    <p data-t="pPlayer">A player built for long listening and study. It remembers where you stopped in every folder, saves bookmarks and clips with notes, plays back only your clips for revision, and changes speed without squeaky voices.</p>
-    <ul class="links">
-      <li><a href="https://github.com/hamsajaisal/accessible-audiobook-player/releases/latest" data-t="lDownload">Download</a></li>
-      <li><a href="https://github.com/hamsajaisal/accessible-audiobook-player" data-t="lSource">Source code</a></li>
-    </ul>
-  </article>
-
-  <article class="project">
-    <h3>India Map for the Visually Impaired</h3>
-    <span class="kind" data-t="kWeb">Web</span>
-    <p data-t="pMap">An interactive political map of India for teaching geography, usable with a keyboard and a screen reader.</p>
-    <ul class="links">
-      <li><a href="https://hamsajaisal.github.io/india-map-for-vi/" data-t="lTry">Try it</a></li>
-      <li><a href="https://github.com/hamsajaisal/india-map-for-vi" data-t="lSource">Source code</a></li>
-    </ul>
-  </article>
-
-  <h2 id="school" data-t="gSchool">For running a school</h2>
-  <p class="group-note" data-t="nSchool">The paperwork and events that schools repeat every year.</p>
-
-  <article class="project">
-    <h3>Mid Day Meal Accounts Register</h3>
-    <span class="kind" data-t="kWindows">Windows app</span>
-    <p data-t="pMdm">The cash and bank register for the PM POSHAN scheme. The teacher types only the day's expenses; the app does the totals, carries the balance forward and shows when receipts and payments match. Looks like the paper register and works with screen readers.</p>
-    <ul class="links">
-      <li><a href="https://github.com/hamsajaisal/mid-day-meal-register/releases/latest" data-t="lDownload">Download</a></li>
-      <li><a href="https://github.com/hamsajaisal/mid-day-meal-register" data-t="lSource">Source code</a></li>
-    </ul>
-  </article>
-
-  <article class="project">
-    <h3>School EVM (election simulator)</h3>
-    <span class="kind" data-t="kWinAndroid">Windows and Android</span>
-    <p data-t="pEvm">Run a proper student council election: candidate set-up, an EVM-style ballot unit with lights and beep, a controller desk, counting and results. Several devices can connect together, and it speaks to screen readers throughout.</p>
-    <ul class="links">
-      <li><a href="https://github.com/hamsajaisal/school_evm/releases/latest" data-t="lDownload">Download</a></li>
-      <li><a href="https://github.com/hamsajaisal/school_evm" data-t="lSource">Source code</a></li>
-    </ul>
-  </article>
-
-  <h2 id="classroom" data-t="gClass">For the classroom</h2>
-  <p class="group-note" data-t="nClass">Subject tools and games, mostly for Kerala's syllabus. They open in any browser.</p>
-
-  <article class="project">
-    <h3>The Human Eye: Path of Light</h3>
-    <span class="kind" data-t="kWeb">Web</span>
-    <p data-t="pEye">A 3D cutaway of the eye for Class 10 Biology. Light rays pass through each layer and form the image on the retina, following the textbook step by step, and it can be read aloud.</p>
-    <ul class="links">
-      <li><a href="https://hamsajaisal.github.io/eye-model/" data-t="lTry">Try it</a></li>
-      <li><a href="https://github.com/hamsajaisal/eye-model" data-t="lSource">Source code</a></li>
-    </ul>
-  </article>
-
-  <article class="project">
-    <h3>Earth's Rotation</h3>
-    <span class="kind" data-t="kWeb">Web</span>
-    <p data-t="pRotation">Explains longitude and time zones with an interactive globe: how the hours change as the Earth turns.</p>
-    <ul class="links">
-      <li><a href="https://hamsajaisal.github.io/earth-rotation/" data-t="lTry">Try it</a></li>
-      <li><a href="https://github.com/hamsajaisal/earth-rotation" data-t="lSource">Source code</a></li>
-    </ul>
-  </article>
-
-  <article class="project">
-    <h3>Earth's Revolution: The Travelling Sun</h3>
-    <span class="kind" data-t="kWeb">Web</span>
-    <p data-t="pRevolution">Shows why direct sunlight moves between the Tropic of Cancer, the Equator and the Tropic of Capricorn. Malayalam and English. For blind students, the changing latitude becomes a sound that rises and falls.</p>
-    <ul class="links">
-      <li><a href="https://hamsajaisal.github.io/earth-revolution/" data-t="lTry">Try it</a></li>
-      <li><a href="https://github.com/hamsajaisal/earth-revolution" data-t="lSource">Source code</a></li>
-    </ul>
-  </article>
-
-  <article class="project">
-    <h3>Interactive Periodic Table</h3>
-    <span class="kind" data-t="kWeb">Web</span>
-    <p data-t="pPeriodic">A keyboard-friendly periodic table with search, family colours, state at room temperature and an orbit drawing for each element. Works with a screen reader and has touch controls for phones.</p>
-    <ul class="links">
-      <li><a href="https://hamsajaisal.github.io/interactive-periodic-table/" data-t="lTry">Try it</a></li>
-      <li><a href="https://github.com/hamsajaisal/interactive-periodic-table" data-t="lSource">Source code</a></li>
-    </ul>
-  </article>
-
-  <article class="project">
-    <h3>Choco Math</h3>
-    <span class="kind" data-t="kWeb">Web</span>
-    <p data-t="pChoco">Teaches multiplication by building chocolate bars from rows and columns, then practising the tables from 1 to 12 in a garden. Screen-reader friendly, with a mute button.</p>
-    <ul class="links">
-      <li><a href="https://hamsajaisal.github.io/choco-math/" data-t="lPlay">Play it</a></li>
-      <li><a href="https://github.com/hamsajaisal/choco-math" data-t="lSource">Source code</a></li>
-    </ul>
-  </article>
-
-  <article class="project">
-    <h3>Puzzlora: Math Puzzles</h3>
-    <span class="kind" data-t="kWebInstall">Web, installable on phones</span>
-    <p data-t="pPuzzlora">Maths puzzles for Std 1 to 10 in three levels. Every round is made fresh and has exactly one correct answer. Works offline once opened.</p>
-    <ul class="links">
-      <li><a href="https://hamsajaisal.github.io/puzzlora/" data-t="lPlay">Play it</a></li>
-      <li><a href="https://github.com/hamsajaisal/puzzlora" data-t="lSource">Source code</a></li>
-    </ul>
-  </article>
-
-  <article class="project">
-    <h3>Family Word Puzzle</h3>
-    <span class="kind" data-t="kWeb">Web</span>
-    <p data-t="pWord">A letter-grid word game for one or two players taking turns, with different grid sizes and a timer, fully usable with a keyboard and screen reader.</p>
-    <ul class="links">
-      <li><a href="https://hamsajaisal.github.io/family-word-puzzle/" data-t="lPlay">Play it</a></li>
-      <li><a href="https://github.com/hamsajaisal/family-word-puzzle" data-t="lSource">Source code</a></li>
-    </ul>
-  </article>
-
-  <h2 id="community" data-t="gCommunity">For the community</h2>
-  <p class="group-note" data-t="nCommunity">Small tools for everyday life.</p>
-
-  <article class="project">
-    <h3>Qibla Finder</h3>
-    <span class="kind" data-t="kAndroid">Android app</span>
-    <p data-t="pQibla">A Qibla compass with prayer times, several calculation methods, a countdown in English and Malayalam, and spoken announcements. Light on battery.</p>
-    <ul class="links">
-      <li><a href="https://github.com/hamsajaisal/QiblaFinder/releases/latest" data-t="lDownload">Download</a></li>
-      <li><a href="https://github.com/hamsajaisal/QiblaFinder" data-t="lSource">Source code</a></li>
-    </ul>
-  </article>
-
-  <article class="project">
-    <h3>Quran Malayalam Bot</h3>
-    <span class="kind" data-t="kTelegram">Telegram bot</span>
-    <p data-t="pQuran">Send a verse number like 2:255 and get the Malayalam meaning back, in a chat or inline in any conversation. Covers all 114 surahs and 6,236 verses.</p>
-    <ul class="links">
-      <li><a href="https://t.me/quranmlbot" data-t="lBot">Open the bot in Telegram</a></li>
-      <li><a href="https://github.com/hamsajaisal/quran-malayalam-bot" data-t="lSource">Source code</a></li>
-    </ul>
-  </article>
-
-  <h2 id="support" data-t="gSupport">Support my work</h2>
-  <section class="support" aria-labelledby="support">
-    <p data-t="sWhy">All these projects are free and will stay free. If you would like to support the development of my projects, you can give whatever you like, once or whenever you wish. Any amount is welcome.</p>
-    <p class="upi"><span data-t="sUpi">UPI ID:</span> <strong id="upi-id" lang="en">hamsajaisal@ybl</strong><br><span data-t="sName">Name: Hamsa Jaisal</span></p>
-    <img class="qr" src="upi-qr.png" width="240" height="271" data-t-alt="sQrAlt" alt="QR code to pay Hamsa Jaisal K P by UPI. Scan it with any UPI app.">
-    <button class="btn" id="copy-upi" type="button" data-t="sCopy">Copy UPI ID</button>
-    <a class="btn" id="pay-upi" href="upi://pay?pa=hamsajaisal@ybl&amp;pn=Hamsa%20Jaisal&amp;cu=INR" data-t="sPay">Open in a UPI app (phone)</a>
-    <p id="copy-status" role="status" aria-live="polite"></p>
-    <p data-t="sHelp">You can also help without money: try a tool in your school and tell me what to improve.</p>
-  </section>
-
-  <h2 id="contact" data-t="gContact">Contact</h2>
-  <p data-t="cText">Questions, ideas, or a tool your school needs? Message me on Telegram, or see everything on GitHub.</p>
-  <ul class="links">
-    <li><a href="support/" data-t="cAsk">Ask a question or report a problem in any app</a></li>
-    <li><a href="https://t.me/Hamsajaisal" data-t="cTelegram">Message me on Telegram</a></li>
-    <li><a href="https://github.com/hamsajaisal" data-t="cGithub">My GitHub profile</a></li>
-  </ul>
+  </div>
+</section>
 
 </main>
-
-<footer>
-  <p data-t="footer">© 2026 Hamsa Jaisal KP. Each project has its own open source licence, shown in its source code. This page collects no data and uses no cookies.</p>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav data-aria-en="Footer" data-aria-ml="അടിക്കുറിപ്പ് മെനു" aria-label="Footer"><ul><li><a href="/"><span class="t-en">Home</span><span class="t-ml" lang="ml">ഹോം</span></a></li><li><a href="/about/"><span class="t-en">About Me</span><span class="t-ml" lang="ml">എന്നെക്കുറിച്ച്</span></a></li><li><a href="/tools/"><span class="t-en">Tools &amp; Applications</span><span class="t-ml" lang="ml">ടൂളുകളും ആപ്പുകളും</span></a></li><li><a href="/blogs/"><span class="t-en">Blogs</span><span class="t-ml" lang="ml">ബ്ലോഗുകൾ</span></a></li><li><a href="/support/"><span class="t-en">Contact</span><span class="t-ml" lang="ml">ബന്ധപ്പെടാൻ</span></a></li></ul></nav>
+    <p class="t-en">© 2026 Hamsa Jaisal KP. Each project has its own open source licence, shown in its source code. This site collects no data and uses no cookies.</p><p class="t-ml" lang="ml">© 2026 Hamsa Jaisal KP. ഓരോ പ്രോജക്ടിനും അതിന്റേതായ ഓപ്പൺ സോഴ്സ് ലൈസൻസ് ഉണ്ട്, അത് source code-ൽ കാണാം. ഈ സൈറ്റ് ഒരു വിവരവും ശേഖരിക്കുന്നില്ല, cookies ഉപയോഗിക്കുന്നില്ല.</p>
+  </div>
 </footer>
-
-<script>
-  // Malayalam texts; the English ones are read from the page itself
-  const ML = {
-    skip: 'പ്രോജക്ടുകളിലേക്ക് പോകാം',
-    title: 'കേരളത്തിലെ ക്ലാസ് മുറികൾക്കായി സൗജന്യ ടൂളുകൾ',
-    lead: 'നമസ്കാരം, ഞാൻ ഹംസ ജൈസൽ കെ.പി. (Hamsa Jaisal KP), പരപ്പനങ്ങാടി സ്വദേശി. കോഴിക്കോട് ഗവൺമെന്റ് കോളേജ് ഓഫ് ടീച്ചർ എജ്യുക്കേഷനിൽ B.Ed വിദ്യാർത്ഥിയാണ്. എനിക്ക് കാഴ്ചപരിമിതിയുണ്ട്, അതുകൊണ്ട് ഞാൻ ഉണ്ടാക്കുന്ന എല്ലാറ്റിലും accessibility പ്രധാനമാണ്. സ്കൂളുകൾക്കും, കാഴ്ചപരിമിതിയുള്ള അധ്യാപകർക്കും കുട്ടികൾക്കും, പരീക്ഷയ്ക്ക് ഒരുങ്ങുന്ന കുട്ടികൾക്കും വേണ്ടി ഞാൻ സൗജന്യ സോഫ്റ്റ്‌വെയറുകൾ ഉണ്ടാക്കുന്നു.',
-    free: '<strong>ഇവിടെയുള്ള എല്ലാ പ്രോജക്ടുകളും സൗജന്യവും ഓപ്പൺ സോഴ്സുമാണ്:</strong> പരസ്യങ്ങളില്ല, ലോഗിൻ ഇല്ല, ആർക്കും GitHub-ൽ code വായിക്കാം.',
-    navLabel: 'ഈ പേജിൽ',
-    navProjects: 'പ്രോജക്ടുകൾ', navSupport: 'പിന്തുണയ്ക്കാം', navContact: 'ബന്ധപ്പെടാൻ',
-    gFlagship: 'പ്രധാന പ്രോജക്ട്',
-    kWebAll: 'വെബ്, ഫോണിലും കമ്പ്യൂട്ടറിലും', kWindows: 'Windows ആപ്പ്', kAndroid: 'Android ആപ്പ്', kWinLinux: 'Windows, Linux', kWinAndroid: 'Windows, Android',
-    kWeb: 'വെബ്', kWebInstall: 'വെബ്, ഫോണിൽ install ചെയ്യാം', kTelegram: 'Telegram bot',
-    lPlay: 'കളിക്കാം', lTry: 'തുറന്നു നോക്കാം', lDownload: 'Download ചെയ്യാം', lSource: 'Source code', lPlayStore: 'Google Play-ൽ നിന്ന്', lApk: 'APK download ചെയ്യാം', lBot: 'Telegram-ൽ bot തുറക്കാം',
-    pMagic: 'ഓരോ മുറിയും ഓരോ USS വിഷയമായ ഒരു 3D കേരള വീട്. ചോദ്യങ്ങൾക്ക് ഉത്തരം നൽകുമ്പോൾ വാതിലുകൾ തുറക്കും. ദിവസേനയുള്ള സർപ്രൈസുകൾ, തെറ്റിയ ചോദ്യങ്ങൾക്ക് റിവിഷൻ അലമാര, കാട്, കണക്കുപാർക്ക്, വള്ളംകളി, ചന്ദ്രനിലേക്കൊരു യാത്ര. മലയാളം, ഇംഗ്ലീഷ് മീഡിയം. ലോഗിൻ ഇല്ല, പരസ്യമില്ല, ഒന്നും ട്രാക്ക് ചെയ്യുന്നില്ല. സ്ക്രീൻ കാണാൻ കഴിയാത്ത കുട്ടികൾക്കായി ഒരു accessibility mode-ഉം ഉണ്ട്.',
-    gAccess: 'കാഴ്ചയെ ആശ്രയിക്കാൻ കഴിയാത്ത അധ്യാപകർക്കും വിദ്യാർത്ഥികൾക്കും',
-    nAccess: 'ഇവയെല്ലാം screen reader-ഉം keyboard-ഉം ഉപയോഗിച്ച് പ്രവർത്തിപ്പിക്കാൻ തയ്യാറാക്കിയവയാണ്.',
-    pSamayam: 'സ്കൂൾ ടൈംടേബിൾ തയ്യാറാക്കുന്നു, ഒരു അധ്യാപകൻ ലീവിലാകുമ്പോൾ ആ ക്ലാസ് ആര് എടുക്കണമെന്നും കണ്ടെത്തുന്നു. Excel-ൽ നിന്ന് അധ്യാപകരെ ചേർക്കാം, clash ഒഴിവാക്കാം, substitution list WhatsApp-ലോ PDF ആയോ പങ്കുവെക്കാം. മലയാളത്തിലും ഇംഗ്ലീഷിലും guide. NVDA, JAWS, Narrator എന്നിവയിൽ പൂർണ്ണമായി പ്രവർത്തിക്കും.',
-    pBoard: 'കാഴ്ചയില്ലാത്തവരോ കാഴ്ചക്കുറവുള്ളവരോ ആയ അധ്യാപകർക്കുള്ള ക്ലാസ് ബോർഡ്. അധ്യാപകൻ NVDA-യോടൊപ്പം keyboard ഉപയോഗിച്ച് type ചെയ്യുന്നു, കുട്ടികൾ laptop-ലോ projector-ലോ വലിയ വ്യക്തമായ എഴുത്തും പട്ടികകളും രൂപങ്ങളും കാണുന്നു. ചോക്ക് കൊണ്ടെന്നപോലെ ഓരോ പോയിന്റായി എഴുതി കാണിക്കാം.',
-    pToolkit: 'ക്ലാസ് രജിസ്റ്റർ, ഹാജർ, ടൈംടേബിൾ, കുറിപ്പുകൾ, ഓർമ്മപ്പെടുത്തലുകൾ എല്ലാം ഒരു ആപ്പിൽ, TalkBack ഉപയോഗിക്കുന്ന അധ്യാപകർക്കായി. പീരിയഡ് തുടങ്ങാറാകുമ്പോൾ ഓർമ്മപ്പെടുത്തൽ ഉറക്കെ പറയും. Internet ഇല്ലാതെയും പ്രവർത്തിക്കും.',
-    pPlayer: 'ദീർഘനേരം കേൾക്കാനും പഠിക്കാനുമുള്ള player. ഓരോ folder-ലും എവിടെ നിർത്തിയെന്ന് ഓർക്കും, കുറിപ്പുകളോടെ bookmark-ഉം clip-ഉം സൂക്ഷിക്കും, റിവിഷന് നിങ്ങളുടെ clip-കൾ മാത്രം പ്ലേ ചെയ്യും. ശബ്ദം വികൃതമാകാതെ വേഗം മാറ്റാം.',
-    pMap: 'ഭൂമിശാസ്ത്രം പഠിപ്പിക്കാൻ ഇന്ത്യയുടെ ഒരു interactive രാഷ്ട്രീയ ഭൂപടം. Keyboard-ഉം screen reader-ഉം കൊണ്ട് ഉപയോഗിക്കാം.',
-    gSchool: 'സ്കൂൾ നടത്തിപ്പിന്',
-    nSchool: 'സ്കൂളുകൾ എല്ലാ വർഷവും ആവർത്തിക്കുന്ന കടലാസുപണികളും പരിപാടികളും.',
-    pMdm: 'PM POSHAN പദ്ധതിയുടെ ക്യാഷ്, ബാങ്ക് രജിസ്റ്റർ. അധ്യാപകൻ അന്നത്തെ ചെലവുകൾ മാത്രം type ചെയ്താൽ മതി; ആകെത്തുക കണക്കാക്കുന്നതും ബാക്കി അടുത്ത ദിവസത്തേക്ക് കൊണ്ടുപോകുന്നതും വരവും ചെലവും ഒത്തുവരുന്നുണ്ടോ എന്ന് കാണിക്കുന്നതും ആപ്പ് ചെയ്യും. കടലാസ് രജിസ്റ്റർ പോലെ തന്നെ, screen reader-ൽ പ്രവർത്തിക്കും.',
-    pEvm: 'സ്കൂൾ പാർലമെന്റ് തിരഞ്ഞെടുപ്പ് ശരിയായ രീതിയിൽ നടത്താം: സ്ഥാനാർത്ഥികളെ ചേർക്കൽ, ലൈറ്റും ബീപ്പും ഉള്ള EVM പോലുള്ള ബാലറ്റ് യൂണിറ്റ്, കൺട്രോൾ യൂണിറ്റ്, വോട്ടെണ്ണൽ, ഫലം. പല ഉപകരണങ്ങൾ ഒന്നിച്ച് ബന്ധിപ്പിക്കാം, മുഴുവൻ screen reader-ൽ പ്രവർത്തിക്കും.',
-    gClass: 'ക്ലാസ് മുറിക്ക്',
-    nClass: 'വിഷയങ്ങൾക്കുള്ള ടൂളുകളും കളികളും, കൂടുതലും കേരള സിലബസിന്. ഏത് browser-ലും തുറക്കാം.',
-    pEye: 'പത്താം ക്ലാസ് ജീവശാസ്ത്രത്തിന് കണ്ണിന്റെ ഒരു 3D മാതൃക. പ്രകാശരശ്മികൾ ഓരോ പാളിയിലൂടെയും കടന്ന് റെറ്റിനയിൽ പ്രതിബിംബം ഉണ്ടാക്കുന്നത് പാഠപുസ്തകത്തിലെ ക്രമത്തിൽ കാണാം, ഉറക്കെ വായിച്ചു കേൾക്കാം.',
-    pRotation: 'രേഖാംശവും സമയമേഖലകളും ഒരു interactive ഗ്ലോബിലൂടെ: ഭൂമി കറങ്ങുമ്പോൾ സമയം എങ്ങനെ മാറുന്നു എന്ന്.',
-    pRevolution: 'സൂര്യന്റെ നേർരശ്മികൾ ഉത്തരായനരേഖ, ഭൂമധ്യരേഖ, ദക്ഷിണായനരേഖ എന്നിവയ്ക്കിടയിൽ മാറുന്നത് എന്തുകൊണ്ട് എന്ന് കാണിക്കുന്നു. മലയാളത്തിലും ഇംഗ്ലീഷിലും. കാഴ്ചയില്ലാത്ത കുട്ടികൾക്കായി, മാറുന്ന അക്ഷാംശം ഉയരുകയും താഴുകയും ചെയ്യുന്ന ശബ്ദമായി കേൾക്കാം.',
-    pPeriodic: 'Keyboard കൊണ്ട് ഉപയോഗിക്കാവുന്ന ആവർത്തനപ്പട്ടിക: തിരയൽ, കുടുംബങ്ങൾക്ക് നിറങ്ങൾ, സാധാരണ താപനിലയിലെ അവസ്ഥ, ഓരോ മൂലകത്തിന്റെയും ഓർബിറ്റ് ചിത്രം. Screen reader-ൽ പ്രവർത്തിക്കും, ഫോണിൽ touch-ഉം.',
-    pChoco: 'വരികളും നിരകളുമായി ചോക്ലേറ്റ് ബാർ ഉണ്ടാക്കി ഗുണനം പഠിപ്പിക്കുന്നു, പിന്നെ ഒരു തോട്ടത്തിൽ 1 മുതൽ 12 വരെയുള്ള ഗുണനപ്പട്ടിക പരിശീലിക്കാം. Screen reader-ന് അനുയോജ്യം, ശബ്ദം നിർത്താൻ ബട്ടണും.',
-    pPuzzlora: 'ഒന്ന് മുതൽ പത്ത് വരെ ക്ലാസുകൾക്ക് മൂന്ന് നിലകളിലായി കണക്ക് പസിലുകൾ. ഓരോ റൗണ്ടും പുതുതായി ഉണ്ടാകും, ഓരോന്നിനും ഒരേയൊരു ശരിയുത്തരം. ഒരിക്കൽ തുറന്നാൽ internet ഇല്ലാതെയും പ്രവർത്തിക്കും.',
-    pWord: 'അക്ഷരങ്ങളുടെ കള്ളികളിൽ നിന്ന് വാക്കുകൾ കണ്ടെത്തുന്ന കളി, ഒരാൾക്കോ രണ്ടുപേർക്ക് മാറിമാറിയോ കളിക്കാം. പല വലിപ്പങ്ങളും ടൈമറും. Keyboard-ഉം screen reader-ഉം കൊണ്ട് പൂർണ്ണമായി കളിക്കാം.',
-    gCommunity: 'സമൂഹത്തിന്',
-    nCommunity: 'ദിവസേനയുള്ള ജീവിതത്തിന് ചെറിയ ടൂളുകൾ.',
-    pQibla: 'നമസ്കാര സമയങ്ങളോടുകൂടിയ ഖിബ്‌ല കോമ്പസ്. പല കണക്കുകൂട്ടൽ രീതികൾ, മലയാളത്തിലും ഇംഗ്ലീഷിലും countdown, ഉറക്കെയുള്ള അറിയിപ്പുകൾ. ബാറ്ററി കുറച്ചേ എടുക്കൂ.',
-    pQuran: '2:255 പോലെ ഒരു ആയത്ത് നമ്പർ അയച്ചാൽ അതിന്റെ മലയാളം അർത്ഥം തിരികെ കിട്ടും, chat-ലോ ഏത് സംഭാഷണത്തിനുള്ളിലോ. 114 സൂറകളും 6,236 ആയത്തുകളും.',
-    gSupport: 'എന്റെ പ്രവർത്തനങ്ങളെ പിന്തുണയ്ക്കാം',
-    sWhy: 'ഈ പ്രോജക്ടുകളെല്ലാം സൗജന്യമാണ്, എപ്പോഴും സൗജന്യമായിരിക്കും. എന്റെ പ്രോജക്ടുകളുടെ വികസനത്തെ പിന്തുണയ്ക്കാൻ ആഗ്രഹിക്കുന്നുവെങ്കിൽ, നിങ്ങൾക്ക് ഇഷ്ടമുള്ള തുക, ഒരിക്കലോ ഇഷ്ടമുള്ളപ്പോഴോ നൽകാം. എത്ര ചെറിയ തുകയും സ്വാഗതം.',
-    sUpi: 'UPI ID:', sName: 'പേര്: Hamsa Jaisal',
-    sQrAlt: 'Hamsa Jaisal K P-ക്ക് UPI വഴി പണം അയക്കാനുള്ള QR code. ഏത് UPI ആപ്പ് കൊണ്ടും scan ചെയ്യാം.',
-    sCopy: 'UPI ID കോപ്പി ചെയ്യാം', sPay: 'UPI ആപ്പിൽ തുറക്കാം (ഫോൺ)',
-    sHelp: 'പണമില്ലാതെയും സഹായിക്കാം: ഒരു ടൂൾ നിങ്ങളുടെ സ്കൂളിൽ ഉപയോഗിച്ചുനോക്കി എന്ത് മെച്ചപ്പെടുത്തണമെന്ന് എന്നോട് പറയൂ.',
-    gContact: 'ബന്ധപ്പെടാൻ',
-    cText: 'ചോദ്യങ്ങളോ ആശയങ്ങളോ, നിങ്ങളുടെ സ്കൂളിന് വേണ്ട ഒരു ടൂളോ ഉണ്ടോ? Telegram-ൽ മെസ്സേജ് അയക്കൂ, അല്ലെങ്കിൽ എല്ലാം GitHub-ൽ കാണാം.',
-    cAsk: 'ഏത് ആപ്പിനെക്കുറിച്ചും സംശയം ചോദിക്കാം / പ്രശ്നം അറിയിക്കാം',
-    cTelegram: 'Telegram-ൽ മെസ്സേജ് അയക്കാം', cGithub: 'എന്റെ GitHub profile',
-    footer: '© 2026 Hamsa Jaisal KP. ഓരോ പ്രോജക്ടിനും അതിന്റേതായ ഓപ്പൺ സോഴ്സ് ലൈസൻസ് ഉണ്ട്, അത് source code-ൽ കാണാം. ഈ പേജ് ഒരു വിവരവും ശേഖരിക്കുന്നില്ല, cookies ഉപയോഗിക്കുന്നില്ല.',
-    docTitle: 'Hamsa Jaisal KP – സ്കൂളുകൾക്കായി സൗജന്യ, ഓപ്പൺ സോഴ്സ് ടൂളുകൾ',
-    copied: 'UPI ID കോപ്പി ചെയ്തു.', copyFail: 'കോപ്പി ചെയ്യാനായില്ല. UPI ID: ',
-  };
-  const EN = { docTitle: document.title, copied: 'UPI ID copied.', copyFail: 'Could not copy. The UPI ID is ' };
-  document.querySelectorAll('[data-t]').forEach((el) => { EN[el.dataset.t] = el.innerHTML; });
-  document.querySelectorAll('[data-t-label]').forEach((el) => { EN[el.dataset.tLabel] = el.getAttribute('aria-label'); });
-  document.querySelectorAll('[data-t-alt]').forEach((el) => { EN[el.dataset.tAlt] = el.alt; });
-  let lang = 'en';
-  function setLang(l, announce) {
-    lang = l;
-    const T = l === 'ml' ? ML : EN;
-    document.documentElement.lang = l;
-    document.title = T.docTitle;
-    document.querySelectorAll('[data-t]').forEach((el) => { if (T[el.dataset.t] != null) el.innerHTML = T[el.dataset.t]; });
-    document.querySelectorAll('[data-t-label]').forEach((el) => el.setAttribute('aria-label', T[el.dataset.tLabel]));
-    document.querySelectorAll('[data-t-alt]').forEach((el) => { el.alt = T[el.dataset.tAlt]; });
-    const btn = document.getElementById('lang-btn');
-    btn.textContent = l === 'ml' ? 'English' : 'മലയാളം';
-    btn.lang = l === 'ml' ? 'en' : 'ml';
-    document.getElementById('copy-status').textContent = announce ? (l === 'ml' ? 'ഇപ്പോൾ മലയാളത്തിൽ.' : 'Now in English.') : '';
-    try { localStorage.setItem('lang', l); } catch (e) {}
-  }
-  // language: ?lang=ml in the link wins, then the last choice, then the browser's language
-  const asked = new URLSearchParams(location.search).get('lang');
-  let saved = null;
-  try { saved = localStorage.getItem('lang'); } catch (e) {}
-  const start = asked || saved || ((navigator.language || '').startsWith('ml') ? 'ml' : 'en');
-  if (start === 'ml') setLang('ml', false);
-  document.getElementById('lang-btn').addEventListener('click', () => setLang(lang === 'ml' ? 'en' : 'ml', true));
-
-  // copy the UPI ID; the status line is read by screen readers
-  document.getElementById('copy-upi').addEventListener('click', async () => {
-    const id = document.getElementById('upi-id').textContent;
-    const T = lang === 'ml' ? ML : EN;
-    let ok = false;
-    try { await navigator.clipboard.writeText(id); ok = true; } catch (e) {}
-    if (!ok) {
-      const box = document.createElement('textarea');
-      box.value = id; box.setAttribute('readonly', ''); box.style.cssText = 'position:fixed;left:-9999px;top:0;';
-      document.body.append(box); box.select();
-      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
-      box.remove(); document.getElementById('copy-upi').focus();
-    }
-    document.getElementById('copy-status').textContent = ok ? T.copied : T.copyFail + id;
-  });
-  // the UPI app link only works on phones
-  if (!matchMedia('(pointer: coarse)').matches) document.getElementById('pay-upi').hidden = true;
-</script>
 </body>
 </html>

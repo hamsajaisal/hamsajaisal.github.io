@@ -1,0 +1,886 @@
+{
+  "_help": "Each tool has: slug (guide page address under /tools/), support (key on the support page), name, cat, kind, desc, primary link, optional more links, source, steps, tips, and video. To add a video, set video to {\"youtube\": \"VIDEO-ID\"} or {\"archive\": \"ITEM-ID\"}. Leave it null when there is no video. Then run: python _build/build.py",
+  "categories": [
+    {
+      "id": "flagship",
+      "en": "Flagship project",
+      "ml": "പ്രധാന പ്രോജക്ട്"
+    },
+    {
+      "id": "access",
+      "en": "For teachers and students who can't rely on sight",
+      "ml": "കാഴ്ചയെ ആശ്രയിക്കാൻ കഴിയാത്ത അധ്യാപകർക്കും വിദ്യാർത്ഥികൾക്കും",
+      "note_en": "Each of these is built to be used with a screen reader and a keyboard.",
+      "note_ml": "ഇവയെല്ലാം screen reader-ഉം keyboard-ഉം ഉപയോഗിച്ച് പ്രവർത്തിപ്പിക്കാൻ തയ്യാറാക്കിയവയാണ്."
+    },
+    {
+      "id": "school",
+      "en": "For running a school",
+      "ml": "സ്കൂൾ നടത്തിപ്പിന്",
+      "note_en": "The paperwork and events that schools repeat every year.",
+      "note_ml": "സ്കൂളുകൾ എല്ലാ വർഷവും ആവർത്തിക്കുന്ന കടലാസുപണികളും പരിപാടികളും."
+    },
+    {
+      "id": "exam",
+      "en": "For exam preparation",
+      "ml": "പരീക്ഷാ പരിശീലനത്തിന്",
+      "note_en": "Practice for competitive exams, on any phone or computer.",
+      "note_ml": "മത്സരപ്പരീക്ഷകൾക്കുള്ള പരിശീലനം, ഏത് ഫോണിലും കമ്പ്യൂട്ടറിലും."
+    },
+    {
+      "id": "classroom",
+      "en": "For the classroom",
+      "ml": "ക്ലാസ് മുറിക്ക്",
+      "note_en": "Subject tools and games, mostly for Kerala's syllabus. They open in any browser.",
+      "note_ml": "വിഷയങ്ങൾക്കുള്ള ടൂളുകളും കളികളും, കൂടുതലും കേരള സിലബസിന്. ഏത് browser-ലും തുറക്കാം."
+    },
+    {
+      "id": "community",
+      "en": "For the community",
+      "ml": "സമൂഹത്തിന്",
+      "note_en": "Small tools for everyday life.",
+      "note_ml": "ദിവസേനയുള്ള ജീവിതത്തിന് ചെറിയ ടൂളുകൾ."
+    }
+  ],
+  "tools": [
+    {
+      "slug": "magic-home-tour",
+      "support": "magic-home-tour",
+      "cat": "flagship",
+      "name": "Magic Home Tour",
+      "name_ml": "മാജിക് ഹോം ടൂർ",
+      "subtitle_en": "USS practice game",
+      "subtitle_ml": "USS പരിശീലന കളി",
+      "kind": {
+        "en": "Web, phone or computer",
+        "ml": "വെബ്, ഫോണിലും കമ്പ്യൂട്ടറിലും"
+      },
+      "desc": {
+        "en": "A 3D Kerala house where every room is a USS subject and the doors open when you answer questions. Daily surprises, a revision cupboard for wrong answers, a terrace with kite flying and star counting, and a secret attic. Malayalam and English medium, no login, no ads, nothing tracked. It also has an accessibility mode for children who cannot see the screen.",
+        "ml": "ഓരോ മുറിയും ഓരോ USS വിഷയമായ ഒരു 3D കേരള വീട്. ചോദ്യങ്ങൾക്ക് ഉത്തരം നൽകുമ്പോൾ വാതിലുകൾ തുറക്കും. ദിവസേനയുള്ള സർപ്രൈസുകൾ, തെറ്റിയ ചോദ്യങ്ങൾക്ക് റിവിഷൻ അലമാര, പട്ടം പറത്തലും നക്ഷത്രം എണ്ണലുമുള്ള ടെറസ്, ഒരു രഹസ്യ മച്ചും. മലയാളം, ഇംഗ്ലീഷ് മീഡിയം. ലോഗിൻ ഇല്ല, പരസ്യമില്ല, ഒന്നും ട്രാക്ക് ചെയ്യുന്നില്ല. സ്ക്രീൻ കാണാൻ കഴിയാത്ത കുട്ടികൾക്കായി ഒരു accessibility mode-ഉം ഉണ്ട്."
+      },
+      "primary": {
+        "href": "/magic-home-tour/",
+        "action": "try"
+      },
+      "source": "https://github.com/hamsajaisal/magic-home-tour",
+      "steps": {
+        "en": [
+          "Open Magic Home Tour in Chrome on a phone or a computer. There is no login.",
+          "Choose Malayalam medium or English medium. The language button switches at any time, even in the middle of a question.",
+          "Press Let's play to walk around the house. If you only want questions, choose Quiz only mode next to it, then pick a subject, a chapter and how many questions.",
+          "Walk to a room door and answer the questions to open it. Each room is one USS subject, and every open room has a gift box with a surprise.",
+          "Questions you get wrong go into the Revision Cupboard at the back of the hall, so you can practise them again.",
+          "To use the game without internet, open Settings. It shows how to add the game to the home screen like an app."
+        ],
+        "ml": [
+          "ഫോണിലോ കമ്പ്യൂട്ടറിലോ Chrome-ൽ Magic Home Tour തുറക്കുക. ലോഗിൻ ഒന്നും വേണ്ട.",
+          "മലയാളം മീഡിയമോ ഇംഗ്ലീഷ് മീഡിയമോ തിരഞ്ഞെടുക്കുക. ഭാഷാ ബട്ടൺ ഏത് സമയത്തും, ചോദ്യത്തിന്റെ ഇടയിൽ പോലും, മാറ്റാം.",
+          "വീട്ടിലൂടെ നടക്കാൻ Let's play അമർത്തുക. ചോദ്യങ്ങൾ മാത്രം മതിയെങ്കിൽ അതിനടുത്തുള്ള Quiz only mode എടുത്ത്, വിഷയവും അധ്യായവും ചോദ്യങ്ങളുടെ എണ്ണവും തിരഞ്ഞെടുക്കാം.",
+          "ഒരു മുറിയുടെ വാതിലിനടുത്ത് ചെന്ന് ചോദ്യങ്ങൾക്ക് ഉത്തരം നൽകിയാൽ വാതിൽ തുറക്കും. ഓരോ മുറിയും ഓരോ USS വിഷയമാണ്. തുറന്ന ഓരോ മുറിയിലും സർപ്രൈസ് ഉള്ള ഒരു സമ്മാനപ്പെട്ടിയുണ്ട്.",
+          "തെറ്റിയ ചോദ്യങ്ങൾ ഹാളിന്റെ പുറകിലുള്ള റിവിഷൻ അലമാരയിലേക്ക് പോകും. അവ വീണ്ടും പരിശീലിക്കാം.",
+          "Internet ഇല്ലാതെ കളിക്കാൻ Settings തുറക്കുക. ഗെയിം ഒരു ആപ്പ് പോലെ home screen-ൽ ചേർക്കുന്നത് എങ്ങനെയെന്ന് അവിടെ കാണിക്കും."
+        ]
+      },
+      "tips": {
+        "en": [
+          "On a computer, walk with the arrow keys or W A S D, and turn with Q and E. At a door, press Enter.",
+          "On a phone, drag on the left half of the screen to walk and on the right half to turn.",
+          "The speaker button in a question reads it aloud with its choices. Settings, then Read each question aloud, does this for every question. For Malayalam, the phone needs a Malayalam voice (Android: Settings, Text-to-speech, Google, install Malayalam).",
+          "Progress is saved only on this device. My Progress shows the results subject by subject and the questions to practise more."
+        ],
+        "ml": [
+          "കമ്പ്യൂട്ടറിൽ arrow keys അല്ലെങ്കിൽ W A S D കൊണ്ട് നടക്കാം, Q, E കൊണ്ട് തിരിയാം. വാതിലിനടുത്ത് Enter അമർത്തുക.",
+          "ഫോണിൽ സ്ക്രീനിന്റെ ഇടത്തേ പകുതിയിൽ വിരൽ വലിച്ചാൽ നടക്കാം, വലത്തേ പകുതിയിൽ വലിച്ചാൽ തിരിയാം.",
+          "ചോദ്യത്തിലെ speaker ബട്ടൺ ചോദ്യവും ഉത്തരങ്ങളും ഉറക്കെ വായിക്കും. Settings-ൽ Read each question aloud ഓണാക്കിയാൽ എല്ലാ ചോദ്യങ്ങളും വായിക്കും. മലയാളത്തിന് ഫോണിൽ മലയാളം ശബ്ദം വേണം (Android: Settings, Text-to-speech, Google, Malayalam install ചെയ്യുക).",
+          "പുരോഗതി ഈ ഉപകരണത്തിൽ മാത്രമേ സൂക്ഷിക്കൂ. My Progress-ൽ ഓരോ വിഷയത്തിന്റെയും ഫലവും കൂടുതൽ പരിശീലിക്കേണ്ട ചോദ്യങ്ങളും കാണാം."
+        ]
+      },
+      "video": null
+    },
+    {
+      "slug": "samayam",
+      "support": "samayam",
+      "cat": "access",
+      "name": "Samayam",
+      "name_ml": "സമയം",
+      "subtitle_en": "School timetable and substitutions",
+      "subtitle_ml": "സ്കൂൾ ടൈംടേബിളും പകരം ക്രമീകരണവും",
+      "kind": {
+        "en": "Windows app",
+        "ml": "Windows ആപ്പ്"
+      },
+      "desc": {
+        "en": "Makes the school timetable and works out who covers a class when a teacher is on leave. Import teachers from Excel, avoid clashes, and share the substitution list on WhatsApp or as a PDF. Guides in Malayalam and English; works fully with NVDA, JAWS and Narrator.",
+        "ml": "സ്കൂൾ ടൈംടേബിൾ തയ്യാറാക്കുന്നു, ഒരു അധ്യാപകൻ ലീവിലാകുമ്പോൾ ആ ക്ലാസ് ആര് എടുക്കണമെന്നും കണ്ടെത്തുന്നു. Excel-ൽ നിന്ന് അധ്യാപകരെ ചേർക്കാം, clash ഒഴിവാക്കാം, substitution list WhatsApp-ലോ PDF ആയോ പങ്കുവെക്കാം. മലയാളത്തിലും ഇംഗ്ലീഷിലും guide. NVDA, JAWS, Narrator എന്നിവയിൽ പൂർണ്ണമായി പ്രവർത്തിക്കും."
+      },
+      "primary": {
+        "href": "https://github.com/hamsajaisal/samayam/releases/latest",
+        "action": "download"
+      },
+      "source": "https://github.com/hamsajaisal/samayam",
+      "steps": {
+        "en": [
+          "Open the download page and download the Setup file. There is also a Portable file that runs without installing.",
+          "Run the file. If Windows SmartScreen shows a warning, choose More info, then Run anyway.",
+          "Fill in the School profile: sections, working days, periods and their timings.",
+          "Add the classes and teachers. You can also import the teachers from an Excel or Google Sheets file.",
+          "Generate the timetable. On a day when teachers are on leave, open Leave and Substitution, choose the absent teachers, and share the list on WhatsApp or save it as a PDF."
+        ],
+        "ml": [
+          "Download പേജ് തുറന്ന് Setup ഫയൽ download ചെയ്യുക. Install ചെയ്യാതെ ഉപയോഗിക്കാവുന്ന Portable ഫയലും ഉണ്ട്.",
+          "ഫയൽ തുറക്കുക. Windows SmartScreen മുന്നറിയിപ്പ് കാണിച്ചാൽ More info, പിന്നെ Run anyway തിരഞ്ഞെടുക്കുക.",
+          "School profile പൂരിപ്പിക്കുക: വിഭാഗങ്ങൾ, പ്രവൃത്തി ദിവസങ്ങൾ, പീരിയഡുകളും അവയുടെ സമയവും.",
+          "ക്ലാസുകളും അധ്യാപകരെയും ചേർക്കുക. Excel അല്ലെങ്കിൽ Google Sheets ഫയലിൽ നിന്നും അധ്യാപകരെ ചേർക്കാം.",
+          "ടൈംടേബിൾ ഉണ്ടാക്കുക. അധ്യാപകർ ലീവുള്ള ദിവസം Leave and Substitution തുറന്ന്, ലീവായവരെ തിരഞ്ഞെടുത്ത്, ലിസ്റ്റ് WhatsApp-ൽ അയക്കാം അല്ലെങ്കിൽ PDF ആയി സേവ് ചെയ്യാം."
+        ]
+      },
+      "tips": {
+        "en": [
+          "Press F1 for the full guide inside the app. It works without internet. Ctrl+F1 gives help for the part of the screen you are in.",
+          "Alt+L switches the app between Malayalam and English.",
+          "Alt+1 to Alt+0 jump between sections. In the timetable, use the arrow keys to move, Enter to change a period, Space to swap two periods, L to lock and Ctrl+Z to undo.",
+          "There is also a list view of the timetable, which some screen reader users find easier."
+        ],
+        "ml": [
+          "ആപ്പിനുള്ളിലെ മുഴുവൻ guide-ന് F1 അമർത്തുക. Internet ഇല്ലാതെയും കിട്ടും. സ്ക്രീനിലെ ഇപ്പോഴത്തെ ഭാഗത്തിന്റെ സഹായത്തിന് Ctrl+F1.",
+          "Alt+L അമർത്തിയാൽ ആപ്പിന്റെ ഭാഷ മലയാളവും ഇംഗ്ലീഷും തമ്മിൽ മാറും.",
+          "Alt+1 മുതൽ Alt+0 വരെ ഓരോ ഭാഗത്തേക്കും പോകാം. ടൈംടേബിളിൽ arrow keys കൊണ്ട് നീങ്ങാം, Enter കൊണ്ട് പീരിയഡ് മാറ്റാം, Space കൊണ്ട് രണ്ട് പീരിയഡുകൾ തമ്മിൽ മാറ്റാം, L കൊണ്ട് lock ചെയ്യാം, Ctrl+Z കൊണ്ട് undo ചെയ്യാം.",
+          "ടൈംടേബിൾ ഒരു ലിസ്റ്റായും കാണാം. ചില screen reader ഉപയോക്താക്കൾക്ക് അതാണ് എളുപ്പം."
+        ]
+      },
+      "video": null,
+      "more": [
+        {
+          "href": "https://github.com/hamsajaisal/samayam/blob/main/docs/USER_GUIDE_EN.md",
+          "en": "Read the full Samayam user guide (English)",
+          "ml": "സമയം മുഴുവൻ user guide (ഇംഗ്ലീഷ്)"
+        },
+        {
+          "href": "https://github.com/hamsajaisal/samayam/blob/main/docs/USER_GUIDE.md",
+          "en": "Read the full Samayam user guide (Malayalam)",
+          "ml": "സമയം മുഴുവൻ user guide (മലയാളം)"
+        }
+      ]
+    },
+    {
+      "slug": "accessible-blackboard",
+      "support": "accessible-blackboard",
+      "cat": "access",
+      "name": "Accessible Blackboard",
+      "kind": {
+        "en": "Windows app",
+        "ml": "Windows ആപ്പ്"
+      },
+      "desc": {
+        "en": "A classroom board for teachers who are blind or have low vision. The teacher types and uses the keyboard with NVDA, and students see big clear text, tables and shapes on the laptop or projector. Notes can be written out like chalk, one point at a time.",
+        "ml": "കാഴ്ചയില്ലാത്തവരോ കാഴ്ചക്കുറവുള്ളവരോ ആയ അധ്യാപകർക്കുള്ള ക്ലാസ് ബോർഡ്. അധ്യാപകൻ NVDA-യോടൊപ്പം keyboard ഉപയോഗിച്ച് type ചെയ്യുന്നു, കുട്ടികൾ laptop-ലോ projector-ലോ വലിയ വ്യക്തമായ എഴുത്തും പട്ടികകളും രൂപങ്ങളും കാണുന്നു. ചോക്ക് കൊണ്ടെന്നപോലെ ഓരോ പോയിന്റായി എഴുതി കാണിക്കാം."
+      },
+      "primary": {
+        "href": "https://github.com/hamsajaisal/accessible-blackboard/releases/latest",
+        "action": "download"
+      },
+      "source": "https://github.com/hamsajaisal/accessible-blackboard",
+      "steps": {
+        "en": [
+          "Download the Setup file from the download page and install it. It needs Windows 10 or 11 (64-bit). After installing, Ctrl+Alt+B opens it.",
+          "Type on the board. Every line is one point, and students see it in big, clear letters.",
+          "With a projector or second screen, students see only the board while you work on the laptop.",
+          "For prepared notes, copy them or open a Notepad or Word file. Each press of F7 writes the next point on the board like chalk.",
+          "Save the lesson as a file to use again, or export it as a PDF."
+        ],
+        "ml": [
+          "Download പേജിൽ നിന്ന് Setup ഫയൽ download ചെയ്ത് install ചെയ്യുക. Windows 10 അല്ലെങ്കിൽ 11 (64-bit) വേണം. Install ചെയ്ത ശേഷം Ctrl+Alt+B അമർത്തിയാൽ തുറക്കും.",
+          "ബോർഡിൽ type ചെയ്യുക. ഓരോ വരിയും ഓരോ പോയിന്റാണ്. കുട്ടികൾ അത് വലിയ വ്യക്തമായ അക്ഷരങ്ങളിൽ കാണും.",
+          "Projector അല്ലെങ്കിൽ രണ്ടാമത്തെ സ്ക്രീൻ ഉണ്ടെങ്കിൽ, നിങ്ങൾ laptop-ൽ ജോലി ചെയ്യുമ്പോൾ കുട്ടികൾ ബോർഡ് മാത്രം കാണും.",
+          "തയ്യാറാക്കിയ കുറിപ്പുകൾക്ക്, അവ copy ചെയ്യുകയോ ഒരു Notepad, Word ഫയൽ തുറക്കുകയോ ചെയ്യുക. ഓരോ തവണ F7 അമർത്തുമ്പോഴും അടുത്ത പോയിന്റ് ചോക്ക് കൊണ്ടെന്ന പോലെ ബോർഡിൽ എഴുതും.",
+          "പാഠം വീണ്ടും ഉപയോഗിക്കാൻ ഫയലായി സേവ് ചെയ്യാം, അല്ലെങ്കിൽ PDF ആക്കാം."
+        ]
+      },
+      "tips": {
+        "en": [
+          "F1 opens help inside the app, and Shift+F1 lists every key.",
+          "Tables use the usual screen reader table keys: Ctrl+Alt with the arrow keys. Column headings and row numbers are spoken.",
+          "Shapes are drawn with the keyboard, and the place, size and overlaps of every shape are spoken in words."
+        ],
+        "ml": [
+          "F1 ആപ്പിനുള്ളിലെ സഹായം തുറക്കും. Shift+F1 എല്ലാ keys-ന്റെയും ലിസ്റ്റ് കാണിക്കും.",
+          "പട്ടികകളിൽ സാധാരണ screen reader table keys തന്നെ: Ctrl+Alt-ഉം arrow keys-ഉം. കോളം തലക്കെട്ടുകളും വരി നമ്പറുകളും പറയും.",
+          "രൂപങ്ങൾ keyboard കൊണ്ട് വരയ്ക്കാം. ഓരോ രൂപത്തിന്റെയും സ്ഥാനവും വലിപ്പവും വാക്കുകളായി പറഞ്ഞുതരും."
+        ]
+      },
+      "video": null
+    },
+    {
+      "slug": "vi-teacher-toolkit",
+      "support": "vi-teacher-toolkit",
+      "cat": "access",
+      "name": "VI Teacher Toolkit",
+      "kind": {
+        "en": "Android app",
+        "ml": "Android ആപ്പ്"
+      },
+      "desc": {
+        "en": "Class register, attendance, timetable, notes and reminders in one app, made for teachers using TalkBack. Reminders are spoken aloud when a period is about to start. Works offline.",
+        "ml": "ക്ലാസ് രജിസ്റ്റർ, ഹാജർ, ടൈംടേബിൾ, കുറിപ്പുകൾ, ഓർമ്മപ്പെടുത്തലുകൾ എല്ലാം ഒരു ആപ്പിൽ, TalkBack ഉപയോഗിക്കുന്ന അധ്യാപകർക്കായി. പീരിയഡ് തുടങ്ങാറാകുമ്പോൾ ഓർമ്മപ്പെടുത്തൽ ഉറക്കെ പറയും. Internet ഇല്ലാതെയും പ്രവർത്തിക്കും."
+      },
+      "primary": {
+        "href": "https://play.google.com/store/apps/details?id=com.viteacher.toolkit",
+        "action": "play"
+      },
+      "more": [
+        {
+          "href": "https://github.com/hamsajaisal/VITeacherToolkit/releases/latest",
+          "en": "Download the APK file",
+          "ml": "APK ഫയൽ download ചെയ്യാം"
+        }
+      ],
+      "source": "https://github.com/hamsajaisal/VITeacherToolkit",
+      "steps": {
+        "en": [
+          "Install the app from Google Play. You can also download the APK file instead.",
+          "Add your class list, then take attendance each day. TalkBack says clearly whether each student is marked present or absent.",
+          "Set your school hours and periods in the timetable.",
+          "Turn on reminders. The phone speaks aloud when a period is about to start or end.",
+          "Use My Notes for lesson plans, and the Password Locker, protected by a 4-digit PIN, for school portal logins."
+        ],
+        "ml": [
+          "Google Play-ൽ നിന്ന് ആപ്പ് install ചെയ്യുക. പകരം APK ഫയലും download ചെയ്യാം.",
+          "ക്ലാസിലെ കുട്ടികളുടെ ലിസ്റ്റ് ചേർക്കുക, പിന്നെ ഓരോ ദിവസവും ഹാജർ എടുക്കുക. ഓരോ കുട്ടിയും ഹാജരാണോ അല്ലയോ എന്ന് TalkBack വ്യക്തമായി പറയും.",
+          "ടൈംടേബിളിൽ സ്കൂൾ സമയവും പീരിയഡുകളും ക്രമീകരിക്കുക.",
+          "ഓർമ്മപ്പെടുത്തലുകൾ ഓണാക്കുക. പീരിയഡ് തുടങ്ങാറാകുമ്പോഴും തീരാറാകുമ്പോഴും ഫോൺ ഉറക്കെ പറയും.",
+          "പാഠാസൂത്രണത്തിന് My Notes ഉപയോഗിക്കാം. സ്കൂൾ പോർട്ടലുകളുടെ ലോഗിൻ വിവരങ്ങൾ 4 അക്ക PIN ഉള്ള Password Locker-ൽ സൂക്ഷിക്കാം."
+        ]
+      },
+      "tips": {
+        "en": [
+          "Everything is saved only on your phone, and the app works without internet.",
+          "Reminders come back by themselves after the phone restarts."
+        ],
+        "ml": [
+          "എല്ലാ വിവരങ്ങളും നിങ്ങളുടെ ഫോണിൽ മാത്രമേ സൂക്ഷിക്കൂ. Internet ഇല്ലാതെയും ആപ്പ് പ്രവർത്തിക്കും.",
+          "ഫോൺ restart ചെയ്താലും ഓർമ്മപ്പെടുത്തലുകൾ തനിയെ തിരിച്ചുവരും."
+        ]
+      },
+      "video": null
+    },
+    {
+      "slug": "accessible-audiobook-player",
+      "support": "accessible-audiobook-player",
+      "cat": "access",
+      "name": "Accessible Audiobook & Music Player",
+      "kind": {
+        "en": "Windows and Linux",
+        "ml": "Windows, Linux"
+      },
+      "desc": {
+        "en": "A player built for long listening and study. It remembers where you stopped in every folder, saves bookmarks and clips with notes, plays back only your clips for revision, and changes speed without squeaky voices.",
+        "ml": "ദീർഘനേരം കേൾക്കാനും പഠിക്കാനുമുള്ള player. ഓരോ folder-ലും എവിടെ നിർത്തിയെന്ന് ഓർക്കും, കുറിപ്പുകളോടെ bookmark-ഉം clip-ഉം സൂക്ഷിക്കും, റിവിഷന് നിങ്ങളുടെ clip-കൾ മാത്രം പ്ലേ ചെയ്യും. ശബ്ദം വികൃതമാകാതെ വേഗം മാറ്റാം."
+      },
+      "primary": {
+        "href": "https://github.com/hamsajaisal/accessible-audiobook-player/releases/latest",
+        "action": "download"
+      },
+      "source": "https://github.com/hamsajaisal/accessible-audiobook-player",
+      "steps": {
+        "en": [
+          "Open the download page. Download the .exe file for Windows, or the AppImage or .deb file for Linux, and install it.",
+          "Open a folder of audio files, or a single file. MP3, M4A, WAV, FLAC, OGG and AAC all work.",
+          "When you come back to a folder, it starts from where you stopped.",
+          "Save bookmarks, or clips from one time to another (for example 2:10 to 3:45), with your own notes. Revision mode then plays only your clips, one after another."
+        ],
+        "ml": [
+          "Download പേജ് തുറക്കുക. Windows-ന് .exe ഫയലും, Linux-ന് AppImage അല്ലെങ്കിൽ .deb ഫയലും download ചെയ്ത് install ചെയ്യുക.",
+          "Audio ഫയലുകളുള്ള ഒരു folder, അല്ലെങ്കിൽ ഒരു ഫയൽ തുറക്കുക. MP3, M4A, WAV, FLAC, OGG, AAC എല്ലാം പ്രവർത്തിക്കും.",
+          "ഒരു folder വീണ്ടും തുറക്കുമ്പോൾ, കഴിഞ്ഞ തവണ നിർത്തിയിടത്തു നിന്ന് തുടങ്ങും.",
+          "Bookmark-കളും, ഒരു സമയം മുതൽ മറ്റൊരു സമയം വരെയുള്ള clip-കളും (ഉദാഹരണത്തിന് 2:10 മുതൽ 3:45 വരെ) കുറിപ്പുകളോടെ സൂക്ഷിക്കാം. Revision mode നിങ്ങളുടെ clip-കൾ മാത്രം ഒന്നിനു പിറകെ ഒന്നായി പ്ലേ ചെയ്യും."
+        ]
+      },
+      "tips": {
+        "en": [
+          "Space plays or pauses. Left and Right arrows go back or forward 10 seconds. Up and Down arrows change the volume.",
+          "Page Up and Page Down go to the previous or next file in the folder.",
+          "Speed goes from 0.5x to 3x without making voices high-pitched, and the volume can be boosted up to 200%.",
+          "Works with NVDA, JAWS and Narrator on Windows, and Orca on Linux."
+        ],
+        "ml": [
+          "Space പ്ലേ ചെയ്യും അല്ലെങ്കിൽ നിർത്തും. ഇടത്, വലത് arrows 10 സെക്കൻഡ് പുറകോട്ടും മുന്നോട്ടും പോകും. മുകളിലെയും താഴത്തെയും arrows ശബ്ദം കൂട്ടും, കുറയ്ക്കും.",
+          "Page Up, Page Down folder-ലെ മുമ്പത്തെയോ അടുത്തതോ ആയ ഫയലിലേക്ക് പോകും.",
+          "ശബ്ദം കീച്ചിലാകാതെ വേഗം 0.5x മുതൽ 3x വരെ മാറ്റാം. ശബ്ദം 200% വരെ കൂട്ടാം.",
+          "Windows-ൽ NVDA, JAWS, Narrator, Linux-ൽ Orca എന്നിവയിൽ പ്രവർത്തിക്കും."
+        ]
+      },
+      "video": null
+    },
+    {
+      "slug": "india-map-for-vi",
+      "support": "india-map-for-vi",
+      "cat": "access",
+      "name": "India Map for the Visually Impaired",
+      "kind": {
+        "en": "Web",
+        "ml": "വെബ്"
+      },
+      "desc": {
+        "en": "An interactive political map of India for teaching geography, usable with a keyboard and a screen reader.",
+        "ml": "ഭൂമിശാസ്ത്രം പഠിപ്പിക്കാൻ ഇന്ത്യയുടെ ഒരു interactive രാഷ്ട്രീയ ഭൂപടം. Keyboard-ഉം screen reader-ഉം കൊണ്ട് ഉപയോഗിക്കാം."
+      },
+      "primary": {
+        "href": "/india-map-for-vi/",
+        "action": "try"
+      },
+      "source": "https://github.com/hamsajaisal/india-map-for-vi",
+      "steps": {
+        "en": [
+          "Open the map in any browser.",
+          "Type the short code of a state to find it, for example KL for Kerala or UP for Uttar Pradesh. You can also click a state.",
+          "Press Enter to open its details: capital, languages, area, region, attractions, food and culture.",
+          "Press Esc to close the details and clear the selection."
+        ],
+        "ml": [
+          "ഏത് browser-ലും ഭൂപടം തുറക്കുക.",
+          "ഒരു സംസ്ഥാനം കണ്ടെത്താൻ അതിന്റെ ചുരുക്കപ്പേര് type ചെയ്യുക, ഉദാഹരണത്തിന് കേരളത്തിന് KL, ഉത്തർപ്രദേശിന് UP. സംസ്ഥാനത്തിൽ click ചെയ്യുകയും ചെയ്യാം.",
+          "വിവരങ്ങൾ തുറക്കാൻ Enter അമർത്തുക: തലസ്ഥാനം, ഭാഷകൾ, വിസ്തീർണ്ണം, മേഖല, പ്രധാന കാഴ്ചകൾ, ഭക്ഷണവും സംസ്കാരവും.",
+          "വിവരങ്ങൾ അടയ്ക്കാനും തിരഞ്ഞെടുത്തത് മാറ്റാനും Esc അമർത്തുക."
+        ]
+      },
+      "tips": {
+        "en": [
+          "In the details, Space reads them aloud. Arrow keys move the cursor, and Tab goes to the list.",
+          "The TTS button turns reading aloud on or off, and the Sound button turns sounds on or off."
+        ],
+        "ml": [
+          "വിവരങ്ങളിൽ Space അമർത്തിയാൽ ഉറക്കെ വായിക്കും. Arrow keys cursor നീക്കും, Tab ലിസ്റ്റിലേക്ക് പോകും.",
+          "TTS ബട്ടൺ ഉറക്കെ വായിക്കൽ ഓണും ഓഫുമാക്കും. Sound ബട്ടൺ ശബ്ദങ്ങൾ ഓണും ഓഫുമാക്കും."
+        ]
+      },
+      "video": null
+    },
+    {
+      "slug": "mid-day-meal-register",
+      "support": "mid-day-meal-register",
+      "cat": "school",
+      "name": "Mid Day Meal Accounts Register",
+      "name_ml": "ഉച്ചഭക്ഷണ കണക്ക് രജിസ്റ്റർ",
+      "kind": {
+        "en": "Windows app",
+        "ml": "Windows ആപ്പ്"
+      },
+      "desc": {
+        "en": "The cash and bank register for the PM POSHAN scheme. The teacher types only the day's expenses; the app does the totals, carries the balance forward and shows when receipts and payments match. Looks like the paper register and works with screen readers.",
+        "ml": "PM POSHAN പദ്ധതിയുടെ ക്യാഷ്, ബാങ്ക് രജിസ്റ്റർ. അധ്യാപകൻ അന്നത്തെ ചെലവുകൾ മാത്രം type ചെയ്താൽ മതി; ആകെത്തുക കണക്കാക്കുന്നതും ബാക്കി അടുത്ത ദിവസത്തേക്ക് കൊണ്ടുപോകുന്നതും വരവും ചെലവും ഒത്തുവരുന്നുണ്ടോ എന്ന് കാണിക്കുന്നതും ആപ്പ് ചെയ്യും. കടലാസ് രജിസ്റ്റർ പോലെ തന്നെ, screen reader-ൽ പ്രവർത്തിക്കും."
+      },
+      "primary": {
+        "href": "https://github.com/hamsajaisal/mid-day-meal-register/releases/latest",
+        "action": "download"
+      },
+      "more": [
+        {
+          "href": "https://github.com/hamsajaisal/mid-day-meal-register/blob/main/USER_GUIDE.md",
+          "en": "Read the step-by-step user guide",
+          "ml": "ഘട്ടം ഘട്ടമായുള്ള user guide വായിക്കാം"
+        }
+      ],
+      "source": "https://github.com/hamsajaisal/mid-day-meal-register",
+      "steps": {
+        "en": [
+          "Download the Setup file from the download page and install it.",
+          "Enter the opening balance. After that, each day you type only that day's expenses.",
+          "The app works out the totals and carries each day's closing balance to the next day. A green status shows when receipts and payments match.",
+          "Press Ctrl+P to print the register or save it as a PDF, laid out for A4 landscape paper."
+        ],
+        "ml": [
+          "Download പേജിൽ നിന്ന് Setup ഫയൽ download ചെയ്ത് install ചെയ്യുക.",
+          "തുടക്കത്തിലെ ബാക്കി (opening balance) നൽകുക. അതിനു ശേഷം ഓരോ ദിവസവും അന്നത്തെ ചെലവുകൾ മാത്രം type ചെയ്താൽ മതി.",
+          "ആകെത്തുകകൾ ആപ്പ് കണക്കാക്കും, ഓരോ ദിവസത്തെയും ബാക്കി അടുത്ത ദിവസത്തേക്ക് കൊണ്ടുപോകും. വരവും ചെലവും ഒത്തുവരുമ്പോൾ പച്ച നിറത്തിൽ അറിയിക്കും.",
+          "രജിസ്റ്റർ print ചെയ്യാനോ PDF ആക്കാനോ Ctrl+P അമർത്തുക. A4 landscape പേപ്പറിന് പാകത്തിലാണ്."
+        ]
+      },
+      "tips": {
+        "en": [
+          "Alt+N adds a new day, Alt+A adds a new expense item, Alt+C recalculates the whole month, Alt+M shows the month summary and Alt+S saves a backup.",
+          "Every change in the totals is announced to the screen reader."
+        ],
+        "ml": [
+          "Alt+N പുതിയ ദിവസം ചേർക്കും, Alt+A പുതിയ ചെലവ് ചേർക്കും, Alt+C മാസം മുഴുവൻ വീണ്ടും കണക്കാക്കും, Alt+M മാസത്തെ സംഗ്രഹം കാണിക്കും, Alt+S backup സേവ് ചെയ്യും.",
+          "ആകെത്തുകയിലെ ഓരോ മാറ്റവും screen reader-ൽ അറിയിക്കും."
+        ]
+      },
+      "video": null
+    },
+    {
+      "slug": "school-evm",
+      "support": "school-evm",
+      "cat": "school",
+      "name": "School EVM",
+      "subtitle_en": "Election simulator",
+      "subtitle_ml": "തിരഞ്ഞെടുപ്പ് സിമുലേറ്റർ",
+      "kind": {
+        "en": "Windows and Android",
+        "ml": "Windows, Android"
+      },
+      "desc": {
+        "en": "Run a proper student council election: candidate set-up, an EVM-style ballot unit with lights and beep, a controller desk, counting and results. Several devices can connect together without internet, and it speaks to screen readers throughout.",
+        "ml": "സ്കൂൾ പാർലമെന്റ് തിരഞ്ഞെടുപ്പ് ശരിയായ രീതിയിൽ നടത്താം: സ്ഥാനാർത്ഥികളെ ചേർക്കൽ, ലൈറ്റും ബീപ്പും ഉള്ള EVM പോലുള്ള ബാലറ്റ് യൂണിറ്റ്, കൺട്രോൾ യൂണിറ്റ്, വോട്ടെണ്ണൽ, ഫലം. Internet ഇല്ലാതെ പല ഉപകരണങ്ങൾ ഒന്നിച്ച് ബന്ധിപ്പിക്കാം, മുഴുവൻ screen reader-ൽ പ്രവർത്തിക്കും."
+      },
+      "primary": {
+        "href": "https://github.com/hamsajaisal/school_evm/releases/latest",
+        "action": "download"
+      },
+      "source": "https://github.com/hamsajaisal/school_evm",
+      "steps": {
+        "en": [
+          "Download the app for Windows or Android from the download page and install it on each device you will use.",
+          "Set up the election and add the candidates.",
+          "Use one device as the controller desk and another as the ballot unit where students vote. The devices connect to each other without internet.",
+          "When voting is over, count the votes and show the results."
+        ],
+        "ml": [
+          "Download പേജിൽ നിന്ന് Windows-നോ Android-നോ ഉള്ള ആപ്പ് download ചെയ്ത്, ഉപയോഗിക്കുന്ന ഓരോ ഉപകരണത്തിലും install ചെയ്യുക.",
+          "തിരഞ്ഞെടുപ്പ് ക്രമീകരിച്ച് സ്ഥാനാർത്ഥികളെ ചേർക്കുക.",
+          "ഒരു ഉപകരണം കൺട്രോൾ യൂണിറ്റായും മറ്റൊന്ന് കുട്ടികൾ വോട്ട് ചെയ്യുന്ന ബാലറ്റ് യൂണിറ്റായും ഉപയോഗിക്കുക. Internet ഇല്ലാതെ തന്നെ ഉപകരണങ്ങൾ തമ്മിൽ ബന്ധിപ്പിക്കും.",
+          "വോട്ടെടുപ്പ് കഴിഞ്ഞാൽ വോട്ടെണ്ണി ഫലം കാണിക്കുക."
+        ]
+      },
+      "tips": {
+        "en": [],
+        "ml": []
+      },
+      "video": null
+    },
+    {
+      "slug": "prepsphere",
+      "support": "prepsphere",
+      "cat": "exam",
+      "name": "PrepSphere",
+      "subtitle_en": "Competitive exam preparation",
+      "subtitle_ml": "മത്സരപ്പരീക്ഷാ പരിശീലനം",
+      "kind": {
+        "en": "Web, installable on phones and computers",
+        "ml": "വെബ്, ഫോണിലും കമ്പ്യൂട്ടറിലും install ചെയ്യാം"
+      },
+      "desc": {
+        "en": "Practice for Kerala PSC, KTET, Kerala SET and UGC NET: questions, timed mock exams, flashcards and study notes. Works offline once opened, with no login, no ads and no tracking. Your progress stays on your device, with one-click backup.",
+        "ml": "Kerala PSC, KTET, Kerala SET, UGC NET പരീക്ഷകൾക്കുള്ള പരിശീലനം: ചോദ്യങ്ങൾ, സമയബന്ധിതമായ മോക്ക് പരീക്ഷകൾ, flashcards, പഠനക്കുറിപ്പുകൾ. ഒരിക്കൽ തുറന്നാൽ internet ഇല്ലാതെയും പ്രവർത്തിക്കും. ലോഗിൻ ഇല്ല, പരസ്യമില്ല, ട്രാക്കിംഗ് ഇല്ല. പുരോഗതി നിങ്ങളുടെ ഉപകരണത്തിൽ തന്നെ, ഒറ്റ ക്ലിക്കിൽ backup എടുക്കാം."
+      },
+      "primary": {
+        "href": "/prepsphere/",
+        "action": "try"
+      },
+      "source": "https://github.com/hamsajaisal/prepsphere",
+      "steps": {
+        "en": [
+          "Open PrepSphere in a browser on your phone or computer. The browser can also install it like an app.",
+          "Choose your exam: Kerala PSC, KTET, Kerala SET or UGC NET.",
+          "Practise questions, or take a timed mock exam. When you start, the focus moves straight to the question.",
+          "At the end you get your result and a topic-by-topic breakdown.",
+          "Use Backup to save your progress to a file, and Restore to bring it back on another device."
+        ],
+        "ml": [
+          "ഫോണിലോ കമ്പ്യൂട്ടറിലോ browser-ൽ PrepSphere തുറക്കുക. Browser-ൽ നിന്ന് ഒരു ആപ്പ് പോലെ install ചെയ്യാനും പറ്റും.",
+          "നിങ്ങളുടെ പരീക്ഷ തിരഞ്ഞെടുക്കുക: Kerala PSC, KTET, Kerala SET അല്ലെങ്കിൽ UGC NET.",
+          "ചോദ്യങ്ങൾ പരിശീലിക്കാം, അല്ലെങ്കിൽ സമയബന്ധിതമായ മോക്ക് പരീക്ഷ എഴുതാം. തുടങ്ങുമ്പോൾ focus നേരെ ചോദ്യത്തിലേക്ക് പോകും.",
+          "അവസാനം ഫലവും ഓരോ വിഷയത്തിലെയും പ്രകടനവും കാണാം.",
+          "പുരോഗതി ഒരു ഫയലായി സൂക്ഷിക്കാൻ Backup ഉപയോഗിക്കുക. മറ്റൊരു ഉപകരണത്തിൽ തിരികെ കൊണ്ടുവരാൻ Restore."
+        ]
+      },
+      "tips": {
+        "en": [
+          "You can switch the question language in the middle of a question, and the question stays the same.",
+          "In a mock exam, the timer does not interrupt your screen reader. Use Check Remaining Time to hear the time left.",
+          "High contrast mode and extra large text are in the settings."
+        ],
+        "ml": [
+          "ചോദ്യത്തിന്റെ ഇടയിൽ ഭാഷ മാറ്റാം, ചോദ്യം മാറില്ല.",
+          "മോക്ക് പരീക്ഷയിൽ ടൈമർ screen reader-നെ തടസ്സപ്പെടുത്തില്ല. ബാക്കിയുള്ള സമയം അറിയാൻ Check Remaining Time ഉപയോഗിക്കുക.",
+          "High contrast mode-ഉം വളരെ വലിയ അക്ഷരങ്ങളും settings-ൽ ഉണ്ട്."
+        ]
+      },
+      "video": null
+    },
+    {
+      "slug": "eye-model",
+      "support": "eye-model",
+      "cat": "classroom",
+      "name": "The Human Eye: Path of Light",
+      "name_ml": "മനുഷ്യനേത്രം: പ്രകാശത്തിന്റെ പാത",
+      "kind": {
+        "en": "Web",
+        "ml": "വെബ്"
+      },
+      "desc": {
+        "en": "A 3D cutaway of the eye for Class 10 Biology. Light rays pass through each layer and form the image on the retina, following the textbook step by step, and it can be read aloud.",
+        "ml": "പത്താം ക്ലാസ് ജീവശാസ്ത്രത്തിന് കണ്ണിന്റെ ഒരു 3D മാതൃക. പ്രകാശരശ്മികൾ ഓരോ പാളിയിലൂടെയും കടന്ന് റെറ്റിനയിൽ പ്രതിബിംബം ഉണ്ടാക്കുന്നത് പാഠപുസ്തകത്തിലെ ക്രമത്തിൽ കാണാം, ഉറക്കെ വായിച്ചു കേൾക്കാം."
+      },
+      "primary": {
+        "href": "/eye-model/",
+        "action": "try"
+      },
+      "source": "https://github.com/hamsajaisal/eye-model",
+      "steps": {
+        "en": [
+          "Open the eye model in any browser.",
+          "Press Space to play or pause the path of light: object, cornea, aqueous humour, pupil, lens, vitreous humour, retina, optic nerve and brain.",
+          "Use the Right and Left arrow keys to go to the next or previous step.",
+          "Press 1, 2 or 3 to see how the pupil changes in dim and bright light.",
+          "Turn on Voice Narration to have each step explained aloud, which helps in a classroom."
+        ],
+        "ml": [
+          "ഏത് browser-ലും കണ്ണിന്റെ മാതൃക തുറക്കുക.",
+          "പ്രകാശത്തിന്റെ പാത പ്ലേ ചെയ്യാനോ നിർത്താനോ Space അമർത്തുക: വസ്തു, കോർണിയ, അക്വസ് ദ്രവം, പ്യൂപ്പിൾ, ലെൻസ്, വിട്രിയസ് ദ്രവം, റെറ്റിന, നേത്രനാഡി, മസ്തിഷ്കം.",
+          "അടുത്ത ഘട്ടത്തിലേക്കോ മുമ്പത്തേതിലേക്കോ പോകാൻ വലത്, ഇടത് arrow keys.",
+          "മങ്ങിയ വെളിച്ചത്തിലും തീവ്ര വെളിച്ചത്തിലും പ്യൂപ്പിൾ മാറുന്നത് കാണാൻ 1, 2, 3 അമർത്തുക.",
+          "ഓരോ ഘട്ടവും ഉറക്കെ വിശദീകരിക്കാൻ Voice Narration ഓണാക്കുക. ക്ലാസിൽ ഇത് സഹായിക്കും."
+        ]
+      },
+      "tips": {
+        "en": [
+          "Every step is also announced to screen readers."
+        ],
+        "ml": [
+          "ഓരോ ഘട്ടവും screen reader-ലും അറിയിക്കും."
+        ]
+      },
+      "video": null
+    },
+    {
+      "slug": "earth-rotation",
+      "support": "earth-rotation",
+      "cat": "classroom",
+      "name": "Earth's Rotation",
+      "name_ml": "ഭൂമിയുടെ ഭ്രമണം",
+      "kind": {
+        "en": "Web",
+        "ml": "വെബ്"
+      },
+      "desc": {
+        "en": "Explains longitude and time zones with an interactive globe: how the hours change as the Earth turns.",
+        "ml": "രേഖാംശവും സമയമേഖലകളും ഒരു interactive ഗ്ലോബിലൂടെ: ഭൂമി കറങ്ങുമ്പോൾ സമയം എങ്ങനെ മാറുന്നു എന്ന്."
+      },
+      "primary": {
+        "href": "/earth-rotation/",
+        "action": "try"
+      },
+      "source": "https://github.com/hamsajaisal/earth-rotation",
+      "steps": {
+        "en": [
+          "Open the globe in any browser.",
+          "Press Start rotation. It begins at 0 degrees longitude, the Prime Meridian, and the Earth turns 15 degrees every hour.",
+          "Follow the hours passed, the total rotation and the longitude facing you as the Earth turns.",
+          "Change the speed, or turn on Show Sun, Show Tilt, Sound Clues and Spoken Announcements.",
+          "Press Reset to start again. You can also drag the globe sideways to turn it by hand."
+        ],
+        "ml": [
+          "ഏത് browser-ലും ഗ്ലോബ് തുറക്കുക.",
+          "Start rotation അമർത്തുക. 0 ഡിഗ്രി രേഖാംശത്തിൽ (പ്രൈം മെറിഡിയൻ) തുടങ്ങും. ഭൂമി ഓരോ മണിക്കൂറിലും 15 ഡിഗ്രി തിരിയും.",
+          "ഭൂമി തിരിയുമ്പോൾ കഴിഞ്ഞ മണിക്കൂറുകളും ആകെ ഭ്രമണവും മുന്നിലുള്ള രേഖാംശവും ശ്രദ്ധിക്കുക.",
+          "വേഗം മാറ്റാം. Show Sun, Show Tilt, Sound Clues, Spoken Announcements എന്നിവ ഓണാക്കാം.",
+          "വീണ്ടും തുടങ്ങാൻ Reset അമർത്തുക. ഗ്ലോബ് വശത്തേക്ക് വലിച്ച് കൈകൊണ്ടും തിരിക്കാം."
+        ]
+      },
+      "tips": {
+        "en": [],
+        "ml": []
+      },
+      "video": null
+    },
+    {
+      "slug": "earth-revolution",
+      "support": "earth-revolution",
+      "cat": "classroom",
+      "name": "Earth's Revolution: The Travelling Sun",
+      "name_ml": "ഭൂമിയുടെ പരിക്രമണം",
+      "kind": {
+        "en": "Web",
+        "ml": "വെബ്"
+      },
+      "desc": {
+        "en": "Shows why direct sunlight moves between the Tropic of Cancer, the Equator and the Tropic of Capricorn. Malayalam and English. For blind students, the changing latitude becomes a sound that rises and falls.",
+        "ml": "സൂര്യന്റെ നേർരശ്മികൾ ഉത്തരായനരേഖ, ഭൂമധ്യരേഖ, ദക്ഷിണായനരേഖ എന്നിവയ്ക്കിടയിൽ മാറുന്നത് എന്തുകൊണ്ട് എന്ന് കാണിക്കുന്നു. മലയാളത്തിലും ഇംഗ്ലീഷിലും. കാഴ്ചയില്ലാത്ത കുട്ടികൾക്കായി, മാറുന്ന അക്ഷാംശം ഉയരുകയും താഴുകയും ചെയ്യുന്ന ശബ്ദമായി കേൾക്കാം."
+      },
+      "primary": {
+        "href": "/earth-revolution/",
+        "action": "try"
+      },
+      "source": "https://github.com/hamsajaisal/earth-revolution",
+      "steps": {
+        "en": [
+          "Open it in any browser and choose Malayalam or English.",
+          "Move the date slider, or press the Left and Right arrow keys, to move the Earth around the Sun.",
+          "The slider tells you the date and where the direct sunlight falls, for example June 21, 23.5 degrees north of the Equator.",
+          "Turn on the sound: the pitch rises as the direct sunlight moves north and falls as it moves south. Narration reads the key dates aloud.",
+          "Simple Mode hides the extra text if the screen feels too busy."
+        ],
+        "ml": [
+          "ഏത് browser-ലും തുറന്ന് മലയാളമോ ഇംഗ്ലീഷോ തിരഞ്ഞെടുക്കുക.",
+          "ഭൂമിയെ സൂര്യനു ചുറ്റും നീക്കാൻ തീയതിയുടെ slider നീക്കുക, അല്ലെങ്കിൽ ഇടത്, വലത് arrow keys അമർത്തുക.",
+          "തീയതിയും നേർരശ്മി എവിടെ വീഴുന്നു എന്നും slider പറയും, ഉദാഹരണത്തിന് ജൂൺ 21, ഭൂമധ്യരേഖയ്ക്ക് 23.5 ഡിഗ്രി വടക്ക്.",
+          "ശബ്ദം ഓണാക്കുക: നേർരശ്മി വടക്കോട്ട് നീങ്ങുമ്പോൾ ശബ്ദം ഉയരും, തെക്കോട്ട് നീങ്ങുമ്പോൾ താഴും. പ്രധാന തീയതികൾ ഉറക്കെ വായിക്കും.",
+          "സ്ക്രീനിൽ കൂടുതൽ എഴുത്ത് വേണ്ടെങ്കിൽ Simple Mode എടുക്കാം."
+        ]
+      },
+      "tips": {
+        "en": [],
+        "ml": []
+      },
+      "video": null
+    },
+    {
+      "slug": "interactive-periodic-table",
+      "support": "interactive-periodic-table",
+      "cat": "classroom",
+      "name": "Interactive Periodic Table",
+      "name_ml": "ആവർത്തനപ്പട്ടിക",
+      "kind": {
+        "en": "Web",
+        "ml": "വെബ്"
+      },
+      "desc": {
+        "en": "A keyboard-friendly periodic table with search, family colours, state at room temperature and an orbit drawing for each element. Works with a screen reader and has touch controls for phones.",
+        "ml": "Keyboard കൊണ്ട് ഉപയോഗിക്കാവുന്ന ആവർത്തനപ്പട്ടിക: തിരയൽ, കുടുംബങ്ങൾക്ക് നിറങ്ങൾ, സാധാരണ താപനിലയിലെ അവസ്ഥ, ഓരോ മൂലകത്തിന്റെയും ഓർബിറ്റ് ചിത്രം. Screen reader-ൽ പ്രവർത്തിക്കും, ഫോണിൽ touch-ഉം."
+      },
+      "primary": {
+        "href": "/interactive-periodic-table/",
+        "action": "try"
+      },
+      "source": "https://github.com/hamsajaisal/interactive-periodic-table",
+      "steps": {
+        "en": [
+          "Open the table in any browser.",
+          "Move between elements with the arrow keys. Home and End go to the start and end of a row.",
+          "Press Enter or Space to open an element's details with its orbit drawing. Press Esc to close.",
+          "Search by symbol, for example Fe or Au, to jump to an element.",
+          "Switch the view between chemical family and state at room temperature, or highlight one family."
+        ],
+        "ml": [
+          "ഏത് browser-ലും പട്ടിക തുറക്കുക.",
+          "Arrow keys കൊണ്ട് മൂലകങ്ങൾക്കിടയിൽ നീങ്ങാം. Home, End വരിയുടെ തുടക്കത്തിലേക്കും അവസാനത്തിലേക്കും പോകും.",
+          "ഒരു മൂലകത്തിന്റെ വിവരങ്ങളും ഓർബിറ്റ് ചിത്രവും തുറക്കാൻ Enter അല്ലെങ്കിൽ Space. അടയ്ക്കാൻ Esc.",
+          "Fe, Au പോലെ പ്രതീകം കൊണ്ട് തിരഞ്ഞ് ഒരു മൂലകത്തിലേക്ക് നേരെ പോകാം.",
+          "കുടുംബം അനുസരിച്ചോ സാധാരണ താപനിലയിലെ അവസ്ഥ അനുസരിച്ചോ കാണാം, ഒരു കുടുംബം മാത്രം എടുത്തുകാണിക്കാം."
+        ]
+      },
+      "tips": {
+        "en": [
+          "On a phone, use the on-screen direction pad to move between elements."
+        ],
+        "ml": [
+          "ഫോണിൽ, സ്ക്രീനിലെ ദിശാ ബട്ടണുകൾ കൊണ്ട് മൂലകങ്ങൾക്കിടയിൽ നീങ്ങാം."
+        ]
+      },
+      "video": null
+    },
+    {
+      "slug": "choco-math",
+      "support": "choco-math",
+      "cat": "classroom",
+      "name": "Choco Math",
+      "name_ml": "ചോക്കോ മാത്ത്",
+      "kind": {
+        "en": "Web",
+        "ml": "വെബ്"
+      },
+      "desc": {
+        "en": "Teaches multiplication by building chocolate bars from rows and columns, then practising the tables from 1 to 12 in a garden. Screen-reader friendly, with a mute button.",
+        "ml": "വരികളും നിരകളുമായി ചോക്ലേറ്റ് ബാർ ഉണ്ടാക്കി ഗുണനം പഠിപ്പിക്കുന്നു, പിന്നെ ഒരു തോട്ടത്തിൽ 1 മുതൽ 12 വരെയുള്ള ഗുണനപ്പട്ടിക പരിശീലിക്കാം. Screen reader-ന് അനുയോജ്യം, ശബ്ദം നിർത്താൻ ബട്ടണും."
+      },
+      "primary": {
+        "href": "/choco-math/",
+        "action": "try"
+      },
+      "source": "https://github.com/hamsajaisal/choco-math",
+      "steps": {
+        "en": [
+          "Open Choco Math in any browser.",
+          "In the Chocolate Factory, build chocolate bars from rows and columns to see what multiplication means.",
+          "In the Times Table Garden, practise the tables from 1 to 12. Flowers grow with right answers, and hints help after a mistake.",
+          "In the Chocolate Sandbox, build any bar up to 10 by 10 and explore freely."
+        ],
+        "ml": [
+          "ഏത് browser-ലും Choco Math തുറക്കുക.",
+          "Chocolate Factory-യിൽ വരികളും നിരകളുമായി ചോക്ലേറ്റ് ബാറുകൾ ഉണ്ടാക്കി ഗുണനം എന്താണെന്ന് മനസ്സിലാക്കാം.",
+          "Times Table Garden-ൽ 1 മുതൽ 12 വരെയുള്ള ഗുണനപ്പട്ടിക പരിശീലിക്കാം. ശരിയുത്തരത്തിന് പൂക്കൾ വിരിയും, തെറ്റിയാൽ സൂചനകൾ കിട്ടും.",
+          "Chocolate Sandbox-ൽ 10 x 10 വരെ ഏത് വലിപ്പത്തിലുള്ള ബാറും ഉണ്ടാക്കി സ്വതന്ത്രമായി കളിക്കാം."
+        ]
+      },
+      "tips": {
+        "en": [
+          "Use the arrow keys to build the bars. The mute button turns the sounds off and remembers your choice."
+        ],
+        "ml": [
+          "ബാറുകൾ ഉണ്ടാക്കാൻ arrow keys ഉപയോഗിക്കാം. Mute ബട്ടൺ ശബ്ദം നിർത്തും, ആ തിരഞ്ഞെടുപ്പ് ഓർത്തുവെക്കും."
+        ]
+      },
+      "video": null
+    },
+    {
+      "slug": "puzzlora",
+      "support": "puzzlora",
+      "cat": "classroom",
+      "name": "Puzzlora",
+      "subtitle_en": "Math puzzles",
+      "subtitle_ml": "കണക്ക് പസിലുകൾ",
+      "kind": {
+        "en": "Web, installable on phones",
+        "ml": "വെബ്, ഫോണിൽ install ചെയ്യാം"
+      },
+      "desc": {
+        "en": "Maths puzzles for Std 1 to 10 in three levels. Every round is made fresh and has exactly one correct answer. Works offline once opened.",
+        "ml": "ഒന്ന് മുതൽ പത്ത് വരെ ക്ലാസുകൾക്ക് മൂന്ന് നിലകളിലായി കണക്ക് പസിലുകൾ. ഓരോ റൗണ്ടും പുതുതായി ഉണ്ടാകും, ഓരോന്നിനും ഒരേയൊരു ശരിയുത്തരം. ഒരിക്കൽ തുറന്നാൽ internet ഇല്ലാതെയും പ്രവർത്തിക്കും."
+      },
+      "primary": {
+        "href": "/puzzlora/",
+        "action": "try"
+      },
+      "source": "https://github.com/hamsajaisal/puzzlora",
+      "steps": {
+        "en": [
+          "Open Puzzlora in any browser.",
+          "Choose a level: Std 1 to 4, Std 5 to 7, or Std 8 to 10.",
+          "Pick a puzzle, such as Magic Square, Balance the Scale or Emoji Algebra. Each round is new and has exactly one correct answer.",
+          "On a phone, use Add to Home Screen to install it. After the first visit it works without internet."
+        ],
+        "ml": [
+          "ഏത് browser-ലും Puzzlora തുറക്കുക.",
+          "ഒരു നില തിരഞ്ഞെടുക്കുക: 1 മുതൽ 4 വരെ, 5 മുതൽ 7 വരെ, അല്ലെങ്കിൽ 8 മുതൽ 10 വരെ ക്ലാസുകൾ.",
+          "Magic Square, Balance the Scale, Emoji Algebra പോലെ ഒരു പസിൽ എടുക്കുക. ഓരോ റൗണ്ടും പുതിയതാണ്, ഒരേയൊരു ശരിയുത്തരം മാത്രം.",
+          "ഫോണിൽ Add to Home Screen ഉപയോഗിച്ച് install ചെയ്യാം. ആദ്യ തവണ തുറന്ന ശേഷം internet ഇല്ലാതെയും പ്രവർത്തിക്കും."
+        ]
+      },
+      "tips": {
+        "en": [
+          "The stars you collect are saved on your device."
+        ],
+        "ml": [
+          "നേടുന്ന നക്ഷത്രങ്ങൾ നിങ്ങളുടെ ഉപകരണത്തിൽ സൂക്ഷിക്കും."
+        ]
+      },
+      "video": null
+    },
+    {
+      "slug": "family-word-puzzle",
+      "support": "family-word-puzzle",
+      "cat": "classroom",
+      "name": "Family Word Puzzle",
+      "name_ml": "ഫാമിലി വേഡ് പസിൽ",
+      "kind": {
+        "en": "Web",
+        "ml": "വെബ്"
+      },
+      "desc": {
+        "en": "A letter-grid word game for one or two players taking turns, with different grid sizes and a timer, fully usable with a keyboard and screen reader.",
+        "ml": "അക്ഷരങ്ങളുടെ കള്ളികളിൽ നിന്ന് വാക്കുകൾ കണ്ടെത്തുന്ന കളി, ഒരാൾക്കോ രണ്ടുപേർക്ക് മാറിമാറിയോ കളിക്കാം. പല വലിപ്പങ്ങളും ടൈമറും. Keyboard-ഉം screen reader-ഉം കൊണ്ട് പൂർണ്ണമായി കളിക്കാം."
+      },
+      "primary": {
+        "href": "/family-word-puzzle/",
+        "action": "try"
+      },
+      "source": "https://github.com/hamsajaisal/family-word-puzzle",
+      "steps": {
+        "en": [
+          "Choose one player or two players, a grid size from 3 by 3 to 5 by 5, and a time limit. Then press Start Game.",
+          "Make a word by selecting letters that touch each other: across, down or diagonally.",
+          "Move around the grid with the arrow keys. Select the last letter again to remove it.",
+          "Press Enter or the Done button to submit the word. Each letter is worth 10 points. With two players, the turn passes after a correct word."
+        ],
+        "ml": [
+          "ഒരാളോ രണ്ടുപേരോ, 3 x 3 മുതൽ 5 x 5 വരെയുള്ള കള്ളികളുടെ വലിപ്പം, സമയപരിധി എന്നിവ തിരഞ്ഞെടുക്കുക. പിന്നെ Start Game അമർത്തുക.",
+          "തൊട്ടടുത്തുള്ള അക്ഷരങ്ങൾ (കുറുകെ, താഴേക്ക്, ചരിഞ്ഞ്) തിരഞ്ഞെടുത്ത് ഒരു വാക്ക് ഉണ്ടാക്കുക.",
+          "Arrow keys കൊണ്ട് കള്ളികളിലൂടെ നീങ്ങാം. അവസാനം തിരഞ്ഞെടുത്ത അക്ഷരം വീണ്ടും തിരഞ്ഞെടുത്താൽ അത് മാറും.",
+          "വാക്ക് നൽകാൻ Enter അല്ലെങ്കിൽ Done ബട്ടൺ. ഓരോ അക്ഷരത്തിനും 10 പോയിന്റ്. രണ്ടുപേരുണ്ടെങ്കിൽ ശരിയായ വാക്കിനു ശേഷം അടുത്തയാളുടെ ഊഴം."
+        ]
+      },
+      "tips": {
+        "en": [],
+        "ml": []
+      },
+      "video": null
+    },
+    {
+      "slug": "qibla-finder",
+      "support": "qibla-finder",
+      "cat": "community",
+      "name": "Qibla Finder",
+      "name_ml": "ഖിബ്‌ല ഫൈൻഡർ",
+      "kind": {
+        "en": "Android app",
+        "ml": "Android ആപ്പ്"
+      },
+      "desc": {
+        "en": "A Qibla compass with prayer times, several calculation methods, a countdown in English and Malayalam, and spoken announcements. Light on battery.",
+        "ml": "നമസ്കാര സമയങ്ങളോടുകൂടിയ ഖിബ്‌ല കോമ്പസ്. പല കണക്കുകൂട്ടൽ രീതികൾ, മലയാളത്തിലും ഇംഗ്ലീഷിലും countdown, ഉറക്കെയുള്ള അറിയിപ്പുകൾ. ബാറ്ററി കുറച്ചേ എടുക്കൂ."
+      },
+      "primary": {
+        "href": "https://github.com/hamsajaisal/QiblaFinder/releases/latest",
+        "action": "download"
+      },
+      "source": "https://github.com/hamsajaisal/QiblaFinder",
+      "steps": {
+        "en": [
+          "Download the APK file from the download page on your Android phone and install it. If Android asks, allow installing apps from this source.",
+          "Allow location, so the app can work out the direction of the Qibla and the prayer times for your place.",
+          "Hold the phone flat. The compass shows the direction of the Qibla.",
+          "Prayer times and a countdown to the next prayer are shown in English or Malayalam. Spoken announcements can be turned on.",
+          "In the settings you can choose the calculation method, the Asr method (Shafi or Hanafi) and adjust times by up to 30 minutes."
+        ],
+        "ml": [
+          "Android ഫോണിൽ download പേജിൽ നിന്ന് APK ഫയൽ download ചെയ്ത് install ചെയ്യുക. Android ചോദിച്ചാൽ, ഈ വഴിയുള്ള install അനുവദിക്കുക.",
+          "Location അനുവദിക്കുക. എങ്കിലേ നിങ്ങളുടെ സ്ഥലത്തെ ഖിബ്‌ല ദിശയും നമസ്കാര സമയങ്ങളും കണക്കാക്കാൻ പറ്റൂ.",
+          "ഫോൺ നിരപ്പായി പിടിക്കുക. കോമ്പസ് ഖിബ്‌ലയുടെ ദിശ കാണിക്കും.",
+          "നമസ്കാര സമയങ്ങളും അടുത്ത നമസ്കാരത്തിലേക്കുള്ള countdown-ഉം മലയാളത്തിലോ ഇംഗ്ലീഷിലോ കാണാം. ഉറക്കെയുള്ള അറിയിപ്പുകൾ ഓണാക്കാം.",
+          "Settings-ൽ കണക്കുകൂട്ടൽ രീതി, അസർ രീതി (ശാഫി അല്ലെങ്കിൽ ഹനഫി) എന്നിവ തിരഞ്ഞെടുക്കാം, സമയം 30 മിനിറ്റ് വരെ മാറ്റാം."
+        ]
+      },
+      "tips": {
+        "en": [
+          "Built and tested with TalkBack. The app checks for new versions by itself."
+        ],
+        "ml": [
+          "TalkBack ഉപയോഗിച്ച് തയ്യാറാക്കി പരിശോധിച്ചതാണ്. പുതിയ പതിപ്പുകൾ ആപ്പ് തനിയെ പരിശോധിക്കും."
+        ]
+      },
+      "video": null
+    },
+    {
+      "slug": "quran-malayalam-bot",
+      "support": "quran-malayalam-bot",
+      "cat": "community",
+      "name": "Quran Malayalam Bot",
+      "name_ml": "ഖുർആൻ മലയാളം ബോട്ട്",
+      "kind": {
+        "en": "Telegram bot",
+        "ml": "Telegram bot"
+      },
+      "desc": {
+        "en": "Send a verse number like 2:255 and get the Malayalam meaning back, in a chat or inline in any conversation. Covers all 114 surahs and 6,236 verses.",
+        "ml": "2:255 പോലെ ഒരു ആയത്ത് നമ്പർ അയച്ചാൽ അതിന്റെ മലയാളം അർത്ഥം തിരികെ കിട്ടും, chat-ലോ ഏത് സംഭാഷണത്തിനുള്ളിലോ. 114 സൂറകളും 6,236 ആയത്തുകളും."
+      },
+      "primary": {
+        "href": "https://t.me/quranmlbot",
+        "action": "telegram"
+      },
+      "source": "https://github.com/hamsajaisal/quran-malayalam-bot",
+      "steps": {
+        "en": [
+          "Open the bot in Telegram and press Start.",
+          "Send a surah and verse number with a colon between them, for example 2:255.",
+          "Under each verse there are two buttons: word-by-word meaning, and the interpretation of that passage.",
+          "Send /settings to choose the language, the reciter, and whether the interpretation button is shown. Send /qiraat for verse-by-verse audio.",
+          "In any other chat, type @quranmlbot followed by a verse number, for example @quranmlbot 2:255, to share a verse there."
+        ],
+        "ml": [
+          "Telegram-ൽ bot തുറന്ന് Start അമർത്തുക.",
+          "സൂറ നമ്പറും ആയത്ത് നമ്പറും ഇടയിൽ ഒരു colon ഇട്ട് അയക്കുക, ഉദാഹരണത്തിന് 2:255.",
+          "ഓരോ ആയത്തിനും താഴെ രണ്ട് ബട്ടണുകൾ ഉണ്ട്: വാക്കർത്ഥം, ആ ഭാഗത്തിന്റെ വ്യാഖ്യാനം.",
+          "ഭാഷ, ഖാരിഅ്, വ്യാഖ്യാന ബട്ടൺ വേണോ എന്നിവ തിരഞ്ഞെടുക്കാൻ /settings അയക്കുക. ഓരോ ആയത്തിന്റെയും ഓഡിയോയ്ക്ക് /qiraat.",
+          "മറ്റേതെങ്കിലും chat-ൽ @quranmlbot എന്നും പിന്നെ ആയത്ത് നമ്പറും type ചെയ്താൽ (ഉദാഹരണത്തിന് @quranmlbot 2:255) ആ ആയത്ത് അവിടെ പങ്കുവെക്കാം."
+        ]
+      },
+      "tips": {
+        "en": [],
+        "ml": []
+      },
+      "video": null
+    }
+  ]
+}
