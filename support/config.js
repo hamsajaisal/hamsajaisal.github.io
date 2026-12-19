@@ -24,6 +24,7 @@ window.SUPPORT_CONFIG = {
     { key: "earth-rotation", ml: "ഭൂമിയുടെ ഭ്രമണം", en: "Earth Rotation" },
     { key: "eye-model", ml: "കണ്ണിന്റെ മാതൃക", en: "Eye Model" },
     { key: "india-map-for-vi", ml: "ഇന്ത്യ ഭൂപടം (VI)", en: "India Map for VI" },
+    { key: "india-physical-map", ml: "ഇന്ത്യ: ഭൂപ്രകൃതി മാപ്പ്", en: "India Physical Map" },
     { key: "little-kerala", ml: "ലിറ്റിൽ കേരള", en: "Little Kerala" },
     { key: "school-evm", ml: "സ്കൂൾ EVM", en: "School EVM", aliases: ["school_evm"] },
     { key: "accessible-audiobook-player", ml: "Accessible Audiobook Player", en: "Accessible Audiobook Player" },

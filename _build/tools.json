@@ -357,6 +357,53 @@
       "video": null
     },
     {
+      "slug": "india-physical-map",
+      "support": "india-physical-map",
+      "cat": "access",
+      "name": "India Physical Map",
+      "name_ml": "ഇന്ത്യ: ഭൂപ്രകൃതി മാപ്പ്",
+      "kind": {
+        "en": "Web",
+        "ml": "വെബ്"
+      },
+      "desc": {
+        "en": "Rivers, mountains, plains and coasts of India with the sounds of nature, for Classes 7 to 10. Travel down a river and hear a small stream become a wide river.",
+        "ml": "ഇന്ത്യയുടെ നദികളും പർവ്വതങ്ങളും സമതലങ്ങളും തീരങ്ങളും പ്രകൃതിയുടെ ശബ്ദങ്ങളോടെ, 7 മുതൽ 10 വരെ ക്ലാസുകൾക്ക്. നദിയോടൊപ്പം യാത്ര ചെയ്ത് ചെറിയ അരുവി വലിയ നദിയാകുന്നത് കേൾക്കാം."
+      },
+      "primary": {
+        "href": "/india-physical-map/",
+        "action": "try"
+      },
+      "source": "https://github.com/hamsajaisal/india-physical-map",
+      "steps": {
+        "en": [
+          "Open the map in Chrome, Edge, Firefox or Safari. Use headphones if you can.",
+          "Choose a place from the list, for example Ganga, Western Ghats or Arabian Sea. You hear its sound, and its details open.",
+          "For a river, press Next point to travel down it, or Play the whole journey to hear all of it. It tells you the states, towns, heights and the rivers that join.",
+          "To explore the map itself, go to the map and press the arrow keys. With Shift, the steps are smaller. On a phone, use the direction buttons under the map.",
+          "On the map, Space tells you where you are, Enter opens the nearest place, and Esc stops the sound."
+        ],
+        "ml": [
+          "Chrome, Edge, Firefox, Safari എന്നിവയിലൊന്നിൽ മാപ്പ് തുറക്കുക. കഴിയുമെങ്കിൽ ഹെഡ്ഫോൺ ഉപയോഗിക്കുക.",
+          "പട്ടികയിൽ നിന്ന് ഒരു സ്ഥലം തിരഞ്ഞെടുക്കുക, ഉദാഹരണത്തിന് ഗംഗ, പശ്ചിമഘട്ടം, അറബിക്കടൽ. അതിന്റെ ശബ്ദം കേൾക്കാം, വിവരങ്ങളും തുറക്കും.",
+          "നദിയാണെങ്കിൽ “അടുത്ത സ്ഥലം” അമർത്തി താഴേക്ക് യാത്ര ചെയ്യാം. “യാത്ര മുഴുവൻ കേൾക്കാം” അമർത്തിയാൽ മുഴുവനും കേൾക്കാം. സംസ്ഥാനങ്ങളും പട്ടണങ്ങളും ഉയരവും വന്നുചേരുന്ന നദികളും പറയും.",
+          "മാപ്പിലൂടെ സഞ്ചരിക്കാൻ മാപ്പിലേക്ക് പോയി arrow keys അമർത്തുക. Shift കൂടി അമർത്തിയാൽ ചെറിയ ദൂരം നീങ്ങും. ഫോണിൽ മാപ്പിന് താഴെയുള്ള ദിശാ ബട്ടണുകൾ ഉപയോഗിക്കാം.",
+          "മാപ്പിൽ Space അമർത്തിയാൽ എവിടെയാണെന്ന് പറയും, Enter അടുത്തുള്ള സ്ഥലം തുറക്കും, Esc ശബ്ദം നിർത്തും."
+        ]
+      },
+      "tips": {
+        "en": [
+          "If you do not use a screen reader, turn on Read aloud.",
+          "The outlines of the physical divisions and the lines of the mountain ranges are approximate."
+        ],
+        "ml": [
+          "സ്ക്രീൻ റീഡർ ഉപയോഗിക്കാത്തവർക്ക് “ഉറക്കെ വായിക്കുക” ഓണാക്കാം.",
+          "ഭൂപ്രകൃതി വിഭാഗങ്ങളുടെ അതിരുകളും പർവ്വതനിരകളുടെ വരകളും ഏകദേശമാണ്."
+        ]
+      },
+      "video": null
+    },
+    {
       "slug": "mid-day-meal-register",
       "support": "mid-day-meal-register",
       "cat": "school",
