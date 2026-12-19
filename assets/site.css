@@ -171,7 +171,11 @@ html[data-lang="ml"] .eyebrow { letter-spacing: 0; text-transform: none; }
   .section { padding: 48px 0; }
   .hero { padding: 48px 0; }
   .brand { font-size: 1.05rem; }
-  .site-nav a { padding: 8px 10px; }
+  .site-nav a { padding: 8px 9px; font-size: 1rem; }
+  /* name and language button on the first line, menu below */
+  .site-header .wrap { gap: 6px 12px; padding-left: 14px; padding-right: 14px; }
+  .site-nav { order: 3; flex-basis: 100%; }
+  .site-nav ul { gap: 0 2px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 @media (forced-colors: active) { .card, .tool, .support, .facts li { border: 1px solid CanvasText; } .steps li::before { border: 2px solid CanvasText; } }

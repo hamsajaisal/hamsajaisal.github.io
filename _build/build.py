@@ -1,7 +1,8 @@
 """Builds the main site pages from tools.json.
 
 Run from anywhere:   python _build/build.py
-It writes: index.html, about/index.html, tools/index.html, tools/<slug>/index.html
+It writes: index.html, about/index.html, tools/index.html, tools/<slug>/index.html,
+404.html, sitemap.xml, robots.txt, and the menu inside support/index.html
 (The _build folder itself is not published by GitHub Pages.)
 """
 import html
@@ -15,6 +16,7 @@ CATS = DATA["categories"]
 YEAR = 2026
 SUPPORT = "/support/"
 BLOG = "/blogs/"
+SITE = "https://hamsajaisal.com"
 
 
 def e(s):
@@ -50,7 +52,10 @@ NAV = [
 HEAD_SCRIPT = """<script>(function(){var l=null;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');}catch(e){}if(!l)l=(navigator.language||'').indexOf('ml')===0?'ml':'en';if(l!=='ml')l='en';var d=document.documentElement;d.setAttribute('data-lang',l);d.lang=l;var t=d.getAttribute('data-title-'+l);if(t)document.title=t;})();</script>"""
 
 
-def page(current, title_en, title_ml, desc, body, skip_en="Skip to main content", skip_ml="പ്രധാന ഭാഗത്തേക്ക് പോകാം", extra_head=""):
+def page(current, title_en, title_ml, desc, body, skip_en="Skip to main content", skip_ml="പ്രധാന ഭാഗത്തേക്ക് പോകാം", extra_head="", path="/"):
+    """path is the page address for search engines; None means "do not list this page"."""
+    where = (f'<link rel="canonical" href="{SITE}{path}">\n<meta property="og:url" content="{SITE}{path}">'
+             if path else '<meta name="robots" content="noindex">')
     nav = "".join(
         f'<li><a href="{href}"{" aria-current=\"page\"" if key == current else ""}>{t(en, ml)}</a></li>'
         for key, href, en, ml in NAV
@@ -66,8 +71,17 @@ def page(current, title_en, title_ml, desc, body, skip_en="Skip to main content"
 <meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{e(title_en)}">
 <meta property="og:description" content="{e(desc)}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{SITE}/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hamsa Jaisal – free, accessible tools for Kerala classrooms">
+<meta name="twitter:card" content="summary_large_image">
+{where}
 <meta name="theme-color" content="#0d5a4a">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
 {extra_head}</head>
@@ -274,7 +288,7 @@ def build_home():
         {t("You can also help without money: try a tool in your school and tell me what to improve.",
            "പണമില്ലാതെയും സഹായിക്കാം: ഒരു ടൂൾ നിങ്ങളുടെ സ്കൂളിൽ ഉപയോഗിച്ചുനോക്കി എന്ത് മെച്ചപ്പെടുത്തണമെന്ന് എന്നോട് പറയൂ.", "p")}
       </div>
-      <img class="qr" src="/upi-qr.png" width="240" height="271"
+      <img class="qr" src="/upi-qr.png" width="240" height="271" loading="lazy"
         alt="QR code to pay Hamsa Jaisal K P by UPI. Scan it with any UPI app."
         data-alt-en="QR code to pay Hamsa Jaisal K P by UPI. Scan it with any UPI app."
         data-alt-ml="Hamsa Jaisal K P-ക്ക് UPI വഴി പണം അയക്കാനുള്ള QR code. ഏത് UPI ആപ്പ് കൊണ്ടും scan ചെയ്യാം.">
@@ -368,7 +382,7 @@ def build_about():
 </section>
 """
     write("about/index.html", page("about", "About Me – Hamsa Jaisal", "എന്നെക്കുറിച്ച് – ഹംസ ജൈസൽ",
-        "About Hamsa Jaisal KP from Parappanangadi, Kerala, who has a visual impairment and builds free, accessible tools for schools.", body))
+        "About Hamsa Jaisal KP from Parappanangadi, Kerala, who has a visual impairment and builds free, accessible tools for schools.", body, path="/about/"))
 
 
 # ---------- tools list ----------
@@ -420,7 +434,7 @@ def build_tools():
 </div>
 """
     write("tools/index.html", page("tools", "Tools & Applications – Hamsa Jaisal", "ടൂളുകളും ആപ്പുകളും – ഹംസ ജൈസൽ",
-        "Free, accessible tools and apps for Kerala schools, blind and low-vision teachers, and students, with a guide for each one.", body))
+        "Free, accessible tools and apps for Kerala schools, blind and low-vision teachers, and students, with a guide for each one.", body, path="/tools/"))
 
 
 # ---------- guide pages ----------
@@ -484,7 +498,49 @@ def build_guides():
 """
         write(f"tools/{x['slug']}/index.html", page("tools",
             f"How to use {n} – Hamsa Jaisal", f"{m} എങ്ങനെ ഉപയോഗിക്കാം – ഹംസ ജൈസൽ",
-            f"How to use {n}: {x['desc']['en']}", body))
+            f"How to use {n}: {x['desc']['en']}", body, path=f"/tools/{x['slug']}/"))
+
+
+def build_404():
+    body = f"""
+<section class="section" aria-labelledby="nf-title">
+  <div class="wrap">
+    <h1 id="nf-title">{t("This page was not found", "ഈ പേജ് കണ്ടെത്താനായില്ല")}</h1>
+    {t("The address may be wrong, or the page may have moved. Try one of these instead.",
+       "വിലാസം തെറ്റിയതാകാം, അല്ലെങ്കിൽ പേജ് മാറ്റിയതാകാം. പകരം ഇവയിലൊന്ന് നോക്കൂ.", "p", "lead")}
+    <ul class="btn-row">
+      <li><a class="btn" href="/">{t("Go to the home page", "ഹോം പേജിലേക്ക് പോകാം")}</a></li>
+      <li><a class="btn btn-ghost" href="/tools/">{t("See all tools", "എല്ലാ ടൂളുകളും കാണാം")}</a></li>
+      <li><a class="btn btn-ghost" href="{SUPPORT}">{t("Contact me", "എന്നെ ബന്ധപ്പെടാം")}</a></li>
+    </ul>
+  </div>
+</section>
+"""
+    write("404.html", page("404", "Page not found – Hamsa Jaisal", "പേജ് കണ്ടെത്താനായില്ല – ഹംസ ജൈസൽ",
+        "This page was not found.", body, path=None))
+
+
+def build_sitemap():
+    paths = ["/", "/about/", "/tools/"] + [f"/tools/{x['slug']}/" for x in TOOLS] + [BLOG, SUPPORT]
+    paths += [x["primary"]["href"] for x in TOOLS if x["primary"]["href"].startswith("/")]
+    urls = "".join(f"  <url><loc>{SITE}{e(p)}</loc></url>\n" for p in paths)
+    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
+          f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
+    write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+
+
+def build_support_menu():
+    """The contact page is written by hand; only its menu comes from here, between the two marks."""
+    path = os.path.join(ROOT, "support", "index.html")
+    page_html = open(path, encoding="utf-8").read()
+    start, end = "<!-- menu:start (made by _build/build.py) -->", "<!-- menu:end -->"
+    before, rest = page_html.split(start)
+    after = rest.split(end)[1]
+    items = "".join(
+        f'<li><a href="{href}"{" aria-current=\"page\"" if key == "contact" else ""}>{t(en, ml)}</a></li>'
+        for key, href, en, ml in NAV
+    )
+    write("support/index.html", f"{before}{start}<ul>{items}</ul>{end}{after}")
 
 
 def build_blog_layout():
@@ -497,7 +553,7 @@ def build_blog_layout():
     title_ml = "{% if page.title %}{{ page.title | escape }} – ഹംസ ജൈസൽ{% else %}ബ്ലോഗ് – ഹംസ ജൈസൽ{% endif %}"
     desc = "{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 | escape }}{% else %}Blog posts by Hamsa Jaisal KP{% endif %}"
     extra = '<link rel="stylesheet" href="{{ \'/assets/blog.css\' | relative_url }}">\n{% feed_meta %}\n'
-    out = page("blog", title_en, title_ml, desc, "{{ content }}", extra_head=extra)
+    out = page("blog", title_en, title_ml, desc, "{{ content }}", extra_head=extra, path="{{ page.url | relative_url }}")
     out = out.replace(' aria-current="page"', '{% if page.url == \'/\' %} aria-current="page"{% endif %}')
     path = os.path.join(blog_root, "_layouts", "default.html")
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -511,4 +567,7 @@ if __name__ == "__main__":
     build_about()
     build_tools()
     build_guides()
+    build_404()
+    build_sitemap()
+    build_support_menu()
     build_blog_layout()

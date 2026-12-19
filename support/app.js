@@ -6,12 +6,13 @@
   var PROJECTS = CFG.projects || [{ key: "general", ml: "പൊതുവായത്", en: "General" }];
   var STORE_KEY = "support.tickets.v1";
   var LANG_KEY = "support.lang";
+  var SITE_LANG_KEY = "lang"; // the language chosen on the main site
   var POLL_MS = 20000;
 
   var T = {
     ml: {
       skip: "പ്രധാന ഭാഗത്തേക്ക് പോകുക",
-      brand: "സ്കൂളുകൾക്കായുള്ള സൗജന്യ ആപ്പുകൾ",
+      menu: "പ്രധാന മെനു",
       formTitle: "സംശയം ചോദിക്കൂ, പ്രശ്നം അറിയിക്കൂ",
       formIntro: "ആപ്പുകളെക്കുറിച്ചുള്ള സംശയങ്ങൾ, കണ്ടെത്തിയ പ്രശ്നങ്ങൾ, പുതിയ ആശയങ്ങൾ എന്നിവ ഇവിടെ എഴുതാം. മറുപടി ഈ പേജിൽ തന്നെ ലഭിക്കും.",
       project: "ഏത് ആപ്പിനെക്കുറിച്ചാണ്?",
@@ -59,7 +60,7 @@
     },
     en: {
       skip: "Skip to main content",
-      brand: "Free apps for schools",
+      menu: "Main",
       formTitle: "Ask a question or report a problem",
       formIntro: "Write your doubts, problems you found, or new ideas about the apps here. The reply will appear on this page.",
       project: "Which app is this about?",
@@ -107,7 +108,7 @@
     }
   };
 
-  var lang = localStorage.getItem(LANG_KEY) || "ml";
+  var lang = localStorage.getItem(SITE_LANG_KEY) || localStorage.getItem(LANG_KEY) || "ml";
   if (!T[lang]) lang = "ml";
   function t(k) { return T[lang][k]; }
 
@@ -143,6 +144,7 @@
       var v = T[lang][n.getAttribute("data-i18n")];
       if (typeof v === "string") n.textContent = v;
     });
+    $("site-nav").setAttribute("aria-label", t("menu"));
     var btn = $("lang-toggle");
     btn.textContent = t("otherLang");
     btn.setAttribute("lang", t("otherLangCode"));
@@ -427,6 +429,7 @@
   $("lang-toggle").addEventListener("click", function () {
     lang = lang === "ml" ? "en" : "ml";
     localStorage.setItem(LANG_KEY, lang);
+    localStorage.setItem(SITE_LANG_KEY, lang);
     applyLang();
   });
   $("ticket-form").addEventListener("submit", onSubmit);

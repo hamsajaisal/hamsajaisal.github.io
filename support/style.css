@@ -38,7 +38,12 @@ body {
 }
 main, .top { max-width: 44rem; margin: 0 auto; padding: 1rem; }
 .top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
-.brand { margin: 0; font-weight: 600; color: var(--muted); }
+.brand { font-weight: 700; color: var(--fg); text-decoration: none; padding: 0.4rem 0; }
+html[lang="ml"] .t-en, html[lang="en"] .t-ml { display: none; }
+.site-nav { order: 3; flex-basis: 100%; }
+.site-nav ul { display: flex; flex-wrap: wrap; gap: 0 0.25rem; margin: 0; padding: 0; list-style: none; }
+.site-nav a { display: inline-block; padding: 0.45rem 0.6rem; color: var(--accent); font-weight: 600; font-size: 0.95rem; }
+.site-nav a[aria-current="page"] { color: var(--fg); text-decoration: none; border-bottom: 3px solid var(--accent); }
 h1 { font-size: 1.6rem; line-height: 1.3; margin: 0.5rem 0 0.75rem; }
 h2 { font-size: 1.25rem; margin: 1.75rem 0 0.5rem; }
 
