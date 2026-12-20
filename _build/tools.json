@@ -359,7 +359,7 @@
     {
       "slug": "india-physical-map",
       "support": "india-physical-map",
-      "cat": "access",
+      "cat": "classroom",
       "name": "India Physical Map",
       "name_ml": "ഇന്ത്യ: ഭൂപ്രകൃതി മാപ്പ്",
       "kind": {
@@ -367,8 +367,8 @@
         "ml": "വെബ്"
       },
       "desc": {
-        "en": "Rivers, mountains, plains and coasts of India with the sounds of nature, for Classes 7 to 10. Travel down a river and hear a small stream become a wide river.",
-        "ml": "ഇന്ത്യയുടെ നദികളും പർവ്വതങ്ങളും സമതലങ്ങളും തീരങ്ങളും പ്രകൃതിയുടെ ശബ്ദങ്ങളോടെ, 7 മുതൽ 10 വരെ ക്ലാസുകൾക്ക്. നദിയോടൊപ്പം യാത്ര ചെയ്ത് ചെറിയ അരുവി വലിയ നദിയാകുന്നത് കേൾക്കാം."
+        "en": "Rivers, mountains, plains and coasts of India with the sounds of nature, for Classes 7 to 10. Travel down a river and hear a small stream become a wide river. A coloured map with names for those who see it, and full screen reader support.",
+        "ml": "ഇന്ത്യയുടെ നദികളും പർവ്വതങ്ങളും സമതലങ്ങളും തീരങ്ങളും പ്രകൃതിയുടെ ശബ്ദങ്ങളോടെ, 7 മുതൽ 10 വരെ ക്ലാസുകൾക്ക്. നദിയോടൊപ്പം യാത്ര ചെയ്ത് ചെറിയ അരുവി വലിയ നദിയാകുന്നത് കേൾക്കാം. കാണുന്നവർക്ക് പേരുകളും നിറങ്ങളുമുള്ള മാപ്പുണ്ട്; സ്ക്രീൻ റീഡറിലും പൂർണ്ണമായി പ്രവർത്തിക്കും."
       },
       "primary": {
         "href": "/india-physical-map/",
@@ -394,10 +394,14 @@
       "tips": {
         "en": [
           "If you do not use a screen reader, turn on Read aloud.",
+          "With a mouse or touch, press a river or a sign on the map. Make the map bigger to see more names, and drag it to move. For a projector, press Full screen.",
+          "Search finds a place in Malayalam or English. After the first visit, the map also works without internet.",
           "The outlines of the physical divisions and the lines of the mountain ranges are approximate."
         ],
         "ml": [
           "സ്ക്രീൻ റീഡർ ഉപയോഗിക്കാത്തവർക്ക് “ഉറക്കെ വായിക്കുക” ഓണാക്കാം.",
+          "മൗസോ ടച്ചോ ഉപയോഗിച്ച് മാപ്പിലെ നദിയിലോ അടയാളത്തിലോ അമർത്താം. മാപ്പ് വലുതാക്കിയാൽ കൂടുതൽ പേരുകൾ കാണാം, വലിച്ചുനീക്കാം. പ്രൊജക്ടറിൽ കാണിക്കാൻ “മുഴുവൻ സ്ക്രീനിൽ കാണാം” അമർത്തുക.",
+          "മലയാളത്തിലോ ഇംഗ്ലീഷിലോ സ്ഥലം തിരയാം. ഒരിക്കൽ തുറന്നാൽ പിന്നെ ഇന്റർനെറ്റ് ഇല്ലാതെയും പ്രവർത്തിക്കും.",
           "ഭൂപ്രകൃതി വിഭാഗങ്ങളുടെ അതിരുകളും പർവ്വതനിരകളുടെ വരകളും ഏകദേശമാണ്."
         ]
       },
